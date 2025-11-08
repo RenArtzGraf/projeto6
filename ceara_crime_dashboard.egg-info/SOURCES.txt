@@ -1,0 +1,11 @@
+pyproject.toml
+backend/__init__.py
+backend/data_collector.py
+backend/data_processor.py
+backend/geo_manager.py
+backend/mesorregion_processor.py
+ceara_crime_dashboard.egg-info/PKG-INFO
+ceara_crime_dashboard.egg-info/SOURCES.txt
+ceara_crime_dashboard.egg-info/dependency_links.txt
+ceara_crime_dashboard.egg-info/requires.txt
+ceara_crime_dashboard.egg-info/top_level.txt

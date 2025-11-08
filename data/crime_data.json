@@ -1,0 +1,8623 @@
+{
+  "last_update": "2025-10-24T19:27:41.785246",
+  "source": "SSPDS/Supesp - Ceará (CVLI 2009-2024)",
+  "municipalities": [
+    {
+      "name": "Fortaleza",
+      "lat": -3.71664,
+      "lon": -38.5423,
+      "crime_rate": 99,
+      "crimes": {
+        "CVLI": 20513,
+        "HOMICIDIO DOLOSO": 19790,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 369,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 306,
+        "FEMINICÍDIO": 48
+      },
+      "yearly_data": {
+        "2009": 982,
+        "2010": 1236,
+        "2011": 1238,
+        "2012": 1702,
+        "2013": 1994,
+        "2014": 2002,
+        "2015": 1653,
+        "2016": 1012,
+        "2017": 1982,
+        "2018": 1480,
+        "2019": 660,
+        "2020": 1250,
+        "2021": 900,
+        "2022": 850,
+        "2023": 738,
+        "2024": 834
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 19083,
+          "Feminino": 1426,
+          "Não Informado": 4
+        },
+        "raca": {
+          "Não Informada": 17323,
+          "Parda": 2712,
+          "Branca": 330,
+          "Preta": 135,
+          "Indígena": 8,
+          "Amarela": 5
+        },
+        "idade_media": 27.523552502453384,
+        "meio_empregado": {
+          "Arma de fogo": 18276,
+          "Arma branca": 1247,
+          "Outros meios": 896,
+          "Meio não informado": 94
+        }
+      }
+    },
+    {
+      "name": "Caucaia",
+      "lat": -3.72797,
+      "lon": -38.6619,
+      "crime_rate": 98,
+      "crimes": {
+        "CVLI": 3807,
+        "HOMICIDIO DOLOSO": 3726,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 50,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 26,
+        "FEMINICÍDIO": 5
+      },
+      "yearly_data": {
+        "2009": 117,
+        "2010": 204,
+        "2011": 144,
+        "2012": 217,
+        "2013": 276,
+        "2014": 242,
+        "2015": 184,
+        "2016": 195,
+        "2017": 350,
+        "2018": 360,
+        "2019": 218,
+        "2020": 360,
+        "2021": 276,
+        "2022": 182,
+        "2023": 233,
+        "2024": 249
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 3439,
+          "Feminino": 366,
+          "Não Informado": 2
+        },
+        "raca": {
+          "Não Informada": 2957,
+          "Parda": 717,
+          "Branca": 74,
+          "Preta": 50,
+          "Indígena": 5,
+          "Amarela": 4
+        },
+        "idade_media": 28.627354390031876,
+        "meio_empregado": {
+          "Arma de fogo": 3288,
+          "Arma branca": 282,
+          "Outros meios": 215,
+          "Meio não informado": 22
+        }
+      }
+    },
+    {
+      "name": "Maracanaú",
+      "lat": -3.86699,
+      "lon": -38.6259,
+      "crime_rate": 98,
+      "crimes": {
+        "CVLI": 2625,
+        "HOMICIDIO DOLOSO": 2574,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 31,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 15,
+        "FEMINICÍDIO": 5
+      },
+      "yearly_data": {
+        "2009": 107,
+        "2010": 136,
+        "2011": 135,
+        "2012": 156,
+        "2013": 185,
+        "2014": 163,
+        "2015": 182,
+        "2016": 191,
+        "2017": 274,
+        "2018": 223,
+        "2019": 117,
+        "2020": 180,
+        "2021": 116,
+        "2022": 131,
+        "2023": 163,
+        "2024": 166
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 2477,
+          "Feminino": 148
+        },
+        "raca": {
+          "Não Informada": 2023,
+          "Parda": 522,
+          "Branca": 52,
+          "Preta": 25,
+          "Amarela": 3
+        },
+        "idade_media": 28.003772003352893,
+        "meio_empregado": {
+          "Arma de fogo": 2319,
+          "Arma branca": 168,
+          "Outros meios": 129,
+          "Meio não informado": 9
+        }
+      }
+    },
+    {
+      "name": "Juazeiro do Norte",
+      "lat": -7.19621,
+      "lon": -39.3076,
+      "crime_rate": 97,
+      "crimes": {
+        "CVLI": 1595,
+        "HOMICIDIO DOLOSO": 1543,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 23,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 20,
+        "FEMINICÍDIO": 9
+      },
+      "yearly_data": {
+        "2009": 65,
+        "2010": 75,
+        "2011": 76,
+        "2012": 133,
+        "2013": 130,
+        "2014": 150,
+        "2015": 117,
+        "2016": 123,
+        "2017": 133,
+        "2018": 87,
+        "2019": 68,
+        "2020": 134,
+        "2021": 92,
+        "2022": 64,
+        "2023": 66,
+        "2024": 82
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 1481,
+          "Feminino": 114
+        },
+        "raca": {
+          "Não Informada": 1236,
+          "Parda": 276,
+          "Branca": 51,
+          "Preta": 29,
+          "Amarela": 3
+        },
+        "idade_media": 29.582321187584345,
+        "meio_empregado": {
+          "Arma de fogo": 1336,
+          "Arma branca": 165,
+          "Outros meios": 84,
+          "Meio não informado": 10
+        }
+      }
+    },
+    {
+      "name": "Sobral",
+      "lat": -3.68913,
+      "lon": -40.3482,
+      "crime_rate": 97,
+      "crimes": {
+        "CVLI": 1259,
+        "HOMICIDIO DOLOSO": 1197,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 37,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 15,
+        "FEMINICÍDIO": 10
+      },
+      "yearly_data": {
+        "2009": 24,
+        "2010": 35,
+        "2011": 43,
+        "2012": 49,
+        "2013": 73,
+        "2014": 96,
+        "2015": 105,
+        "2016": 54,
+        "2017": 116,
+        "2018": 104,
+        "2019": 58,
+        "2020": 136,
+        "2021": 110,
+        "2022": 74,
+        "2023": 61,
+        "2024": 121
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 1165,
+          "Feminino": 94
+        },
+        "raca": {
+          "Não Informada": 861,
+          "Parda": 347,
+          "Branca": 33,
+          "Preta": 17,
+          "Amarela": 1
+        },
+        "idade_media": 28.66557107641742,
+        "meio_empregado": {
+          "Arma de fogo": 1009,
+          "Arma branca": 177,
+          "Outros meios": 64,
+          "Meio não informado": 9
+        }
+      }
+    },
+    {
+      "name": "Aquiraz",
+      "lat": -3.89929,
+      "lon": -38.3896,
+      "crime_rate": 96,
+      "crimes": {
+        "CVLI": 946,
+        "HOMICIDIO DOLOSO": 916,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 15,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 13,
+        "FEMINICÍDIO": 2
+      },
+      "yearly_data": {
+        "2009": 32,
+        "2010": 41,
+        "2011": 36,
+        "2012": 57,
+        "2013": 77,
+        "2014": 55,
+        "2015": 50,
+        "2016": 57,
+        "2017": 106,
+        "2018": 91,
+        "2019": 37,
+        "2020": 92,
+        "2021": 79,
+        "2022": 71,
+        "2023": 32,
+        "2024": 33
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 864,
+          "Feminino": 81,
+          "Não Informado": 1
+        },
+        "raca": {
+          "Não Informada": 742,
+          "Parda": 179,
+          "Branca": 19,
+          "Preta": 6
+        },
+        "idade_media": 30.180637544273907,
+        "meio_empregado": {
+          "Arma de fogo": 828,
+          "Arma branca": 66,
+          "Outros meios": 48,
+          "Meio não informado": 4
+        }
+      }
+    },
+    {
+      "name": "Maranguape",
+      "lat": -3.89143,
+      "lon": -38.6829,
+      "crime_rate": 96,
+      "crimes": {
+        "CVLI": 930,
+        "HOMICIDIO DOLOSO": 919,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 8,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 35,
+        "2010": 34,
+        "2011": 24,
+        "2012": 32,
+        "2013": 46,
+        "2014": 42,
+        "2015": 55,
+        "2016": 48,
+        "2017": 80,
+        "2018": 134,
+        "2019": 57,
+        "2020": 103,
+        "2021": 36,
+        "2022": 42,
+        "2023": 77,
+        "2024": 85
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 858,
+          "Feminino": 72
+        },
+        "raca": {
+          "Não Informada": 657,
+          "Parda": 242,
+          "Branca": 20,
+          "Preta": 11
+        },
+        "idade_media": 29.11812865497076,
+        "meio_empregado": {
+          "Arma de fogo": 801,
+          "Arma branca": 89,
+          "Outros meios": 36,
+          "Meio não informado": 4
+        }
+      }
+    },
+    {
+      "name": "Horizonte",
+      "lat": -4.1209,
+      "lon": -38.4707,
+      "crime_rate": 95,
+      "crimes": {
+        "CVLI": 737,
+        "HOMICIDIO DOLOSO": 717,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 16,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 4
+      },
+      "yearly_data": {
+        "2009": 31,
+        "2010": 23,
+        "2011": 37,
+        "2012": 51,
+        "2013": 60,
+        "2014": 59,
+        "2015": 41,
+        "2016": 38,
+        "2017": 88,
+        "2018": 70,
+        "2019": 21,
+        "2020": 60,
+        "2021": 44,
+        "2022": 48,
+        "2023": 45,
+        "2024": 21
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 687,
+          "Feminino": 49,
+          "Não Informado": 1
+        },
+        "raca": {
+          "Não Informada": 538,
+          "Parda": 159,
+          "Branca": 29,
+          "Preta": 10,
+          "Indígena": 1
+        },
+        "idade_media": 27.205278592375368,
+        "meio_empregado": {
+          "Arma de fogo": 670,
+          "Arma branca": 41,
+          "Outros meios": 22,
+          "Meio não informado": 4
+        }
+      }
+    },
+    {
+      "name": "Pacajus",
+      "lat": -4.17107,
+      "lon": -38.465,
+      "crime_rate": 95,
+      "crimes": {
+        "CVLI": 760,
+        "HOMICIDIO DOLOSO": 750,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 6,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 3,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 38,
+        "2010": 14,
+        "2011": 16,
+        "2012": 44,
+        "2013": 35,
+        "2014": 53,
+        "2015": 50,
+        "2016": 57,
+        "2017": 108,
+        "2018": 87,
+        "2019": 29,
+        "2020": 82,
+        "2021": 42,
+        "2022": 33,
+        "2023": 36,
+        "2024": 36
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 689,
+          "Feminino": 71
+        },
+        "raca": {
+          "Não Informada": 631,
+          "Parda": 109,
+          "Branca": 10,
+          "Preta": 8,
+          "Amarela": 2
+        },
+        "idade_media": 29.605612998522894,
+        "meio_empregado": {
+          "Arma de fogo": 670,
+          "Arma branca": 51,
+          "Outros meios": 35,
+          "Meio não informado": 4
+        }
+      }
+    },
+    {
+      "name": "Crato",
+      "lat": -7.2153,
+      "lon": -39.4103,
+      "crime_rate": 94,
+      "crimes": {
+        "CVLI": 708,
+        "HOMICIDIO DOLOSO": 682,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 11,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 9,
+        "FEMINICÍDIO": 6
+      },
+      "yearly_data": {
+        "2009": 43,
+        "2010": 41,
+        "2011": 35,
+        "2012": 48,
+        "2013": 49,
+        "2014": 47,
+        "2015": 40,
+        "2016": 61,
+        "2017": 58,
+        "2018": 46,
+        "2019": 19,
+        "2020": 53,
+        "2021": 47,
+        "2022": 36,
+        "2023": 37,
+        "2024": 48
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 664,
+          "Feminino": 44
+        },
+        "raca": {
+          "Não Informada": 539,
+          "Parda": 131,
+          "Preta": 26,
+          "Branca": 12
+        },
+        "idade_media": 29.10015408320493,
+        "meio_empregado": {
+          "Arma de fogo": 544,
+          "Arma branca": 105,
+          "Outros meios": 55,
+          "Meio não informado": 4
+        }
+      }
+    },
+    {
+      "name": "Pacatuba",
+      "lat": -3.9784,
+      "lon": -38.6183,
+      "crime_rate": 94,
+      "crimes": {
+        "CVLI": 643,
+        "HOMICIDIO DOLOSO": 619,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 15,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 5,
+        "FEMINICÍDIO": 4
+      },
+      "yearly_data": {
+        "2009": 19,
+        "2010": 22,
+        "2011": 18,
+        "2012": 25,
+        "2013": 40,
+        "2014": 41,
+        "2015": 43,
+        "2016": 53,
+        "2017": 55,
+        "2018": 55,
+        "2019": 32,
+        "2020": 52,
+        "2021": 52,
+        "2022": 33,
+        "2023": 57,
+        "2024": 46
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 598,
+          "Feminino": 45
+        },
+        "raca": {
+          "Não Informada": 471,
+          "Parda": 151,
+          "Branca": 16,
+          "Preta": 3,
+          "Amarela": 1,
+          "Indígena": 1
+        },
+        "idade_media": 29.56183745583039,
+        "meio_empregado": {
+          "Arma de fogo": 541,
+          "Arma branca": 52,
+          "Outros meios": 48,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Itaitinga",
+      "lat": -3.96577,
+      "lon": -38.5298,
+      "crime_rate": 92,
+      "crimes": {
+        "CVLI": 598,
+        "HOMICIDIO DOLOSO": 587,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 6,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 5
+      },
+      "yearly_data": {
+        "2009": 23,
+        "2010": 21,
+        "2011": 39,
+        "2012": 44,
+        "2013": 58,
+        "2014": 38,
+        "2015": 46,
+        "2016": 33,
+        "2017": 47,
+        "2018": 69,
+        "2019": 13,
+        "2020": 64,
+        "2021": 37,
+        "2022": 24,
+        "2023": 18,
+        "2024": 24
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 567,
+          "Feminino": 31
+        },
+        "raca": {
+          "Não Informada": 484,
+          "Parda": 95,
+          "Branca": 11,
+          "Preta": 8
+        },
+        "idade_media": 28.376163873370576,
+        "meio_empregado": {
+          "Arma de fogo": 508,
+          "Outros meios": 59,
+          "Arma branca": 29,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Quixadá",
+      "lat": -4.9663,
+      "lon": -39.0155,
+      "crime_rate": 92,
+      "crimes": {
+        "CVLI": 598,
+        "HOMICIDIO DOLOSO": 583,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 11,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 3,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 21,
+        "2010": 28,
+        "2011": 29,
+        "2012": 38,
+        "2013": 60,
+        "2014": 49,
+        "2015": 46,
+        "2016": 49,
+        "2017": 34,
+        "2018": 56,
+        "2019": 23,
+        "2020": 40,
+        "2021": 23,
+        "2022": 32,
+        "2023": 42,
+        "2024": 28
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 554,
+          "Feminino": 44
+        },
+        "raca": {
+          "Não Informada": 460,
+          "Parda": 117,
+          "Branca": 15,
+          "Preta": 6
+        },
+        "idade_media": 32.32592592592592,
+        "meio_empregado": {
+          "Arma de fogo": 496,
+          "Arma branca": 74,
+          "Outros meios": 25,
+          "Meio não informado": 3
+        }
+      }
+    },
+    {
+      "name": "Russas",
+      "lat": -4.92673,
+      "lon": -37.9721,
+      "crime_rate": 92,
+      "crimes": {
+        "CVLI": 572,
+        "HOMICIDIO DOLOSO": 562,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 4,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 3,
+        "FEMINICÍDIO": 3
+      },
+      "yearly_data": {
+        "2009": 17,
+        "2010": 15,
+        "2011": 23,
+        "2012": 31,
+        "2013": 58,
+        "2014": 65,
+        "2015": 59,
+        "2016": 71,
+        "2017": 46,
+        "2018": 39,
+        "2019": 16,
+        "2020": 32,
+        "2021": 24,
+        "2022": 31,
+        "2023": 26,
+        "2024": 19
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 535,
+          "Feminino": 37
+        },
+        "raca": {
+          "Não Informada": 428,
+          "Parda": 108,
+          "Branca": 27,
+          "Preta": 9
+        },
+        "idade_media": 30.360294117647058,
+        "meio_empregado": {
+          "Arma de fogo": 495,
+          "Arma branca": 42,
+          "Outros meios": 31,
+          "Meio não informado": 4
+        }
+      }
+    },
+    {
+      "name": "Cascavel",
+      "lat": -4.12967,
+      "lon": -38.2412,
+      "crime_rate": 91,
+      "crimes": {
+        "CVLI": 537,
+        "HOMICIDIO DOLOSO": 520,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 12,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 3,
+        "FEMINICÍDIO": 2
+      },
+      "yearly_data": {
+        "2009": 10,
+        "2010": 13,
+        "2011": 16,
+        "2012": 31,
+        "2013": 27,
+        "2014": 27,
+        "2015": 23,
+        "2016": 18,
+        "2017": 40,
+        "2018": 36,
+        "2019": 26,
+        "2020": 63,
+        "2021": 64,
+        "2022": 59,
+        "2023": 46,
+        "2024": 38
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 501,
+          "Feminino": 36
+        },
+        "raca": {
+          "Não Informada": 440,
+          "Parda": 77,
+          "Branca": 10,
+          "Preta": 8,
+          "Indígena": 1,
+          "Amarela": 1
+        },
+        "idade_media": 31.251509054325957,
+        "meio_empregado": {
+          "Arma de fogo": 459,
+          "Arma branca": 44,
+          "Outros meios": 31,
+          "Meio não informado": 3
+        }
+      }
+    },
+    {
+      "name": "Eusébio",
+      "lat": -3.8925,
+      "lon": -38.4559,
+      "crime_rate": 91,
+      "crimes": {
+        "CVLI": 560,
+        "HOMICIDIO DOLOSO": 550,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 9,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 18,
+        "2010": 32,
+        "2011": 24,
+        "2012": 54,
+        "2013": 63,
+        "2014": 69,
+        "2015": 32,
+        "2016": 51,
+        "2017": 49,
+        "2018": 33,
+        "2019": 24,
+        "2020": 33,
+        "2021": 27,
+        "2022": 17,
+        "2023": 14,
+        "2024": 20
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 526,
+          "Feminino": 34
+        },
+        "raca": {
+          "Não Informada": 461,
+          "Parda": 79,
+          "Branca": 16,
+          "Preta": 3,
+          "Indígena": 1
+        },
+        "idade_media": 27.952,
+        "meio_empregado": {
+          "Arma de fogo": 513,
+          "Arma branca": 26,
+          "Outros meios": 19,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Itapipoca",
+      "lat": -3.49933,
+      "lon": -39.5836,
+      "crime_rate": 90,
+      "crimes": {
+        "CVLI": 450,
+        "HOMICIDIO DOLOSO": 438,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 4,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 4,
+        "FEMINICÍDIO": 4
+      },
+      "yearly_data": {
+        "2009": 14,
+        "2010": 19,
+        "2011": 51,
+        "2012": 33,
+        "2013": 36,
+        "2014": 20,
+        "2015": 25,
+        "2016": 22,
+        "2017": 12,
+        "2018": 22,
+        "2019": 21,
+        "2020": 24,
+        "2021": 16,
+        "2022": 5,
+        "2023": 54,
+        "2024": 76
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 423,
+          "Feminino": 27
+        },
+        "raca": {
+          "Não Informada": 353,
+          "Parda": 79,
+          "Branca": 12,
+          "Preta": 6
+        },
+        "idade_media": 32.095238095238095,
+        "meio_empregado": {
+          "Arma de fogo": 321,
+          "Arma branca": 90,
+          "Outros meios": 35,
+          "Meio não informado": 4
+        }
+      }
+    },
+    {
+      "name": "Morada Nova",
+      "lat": -5.09736,
+      "lon": -38.3702,
+      "crime_rate": 90,
+      "crimes": {
+        "CVLI": 519,
+        "HOMICIDIO DOLOSO": 505,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 10,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 4
+      },
+      "yearly_data": {
+        "2009": 15,
+        "2010": 15,
+        "2011": 16,
+        "2012": 25,
+        "2013": 42,
+        "2014": 37,
+        "2015": 60,
+        "2016": 50,
+        "2017": 44,
+        "2018": 26,
+        "2019": 19,
+        "2020": 22,
+        "2021": 35,
+        "2022": 40,
+        "2023": 37,
+        "2024": 36
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 478,
+          "Feminino": 41
+        },
+        "raca": {
+          "Não Informada": 456,
+          "Parda": 46,
+          "Branca": 15,
+          "Preta": 2
+        },
+        "idade_media": 32.38085539714868,
+        "meio_empregado": {
+          "Arma de fogo": 448,
+          "Arma branca": 44,
+          "Outros meios": 26,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Limoeiro do Norte",
+      "lat": -5.14392,
+      "lon": -38.0847,
+      "crime_rate": 89,
+      "crimes": {
+        "CVLI": 422,
+        "HOMICIDIO DOLOSO": 418,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2
+      },
+      "yearly_data": {
+        "2009": 4,
+        "2010": 13,
+        "2011": 26,
+        "2012": 26,
+        "2013": 35,
+        "2014": 36,
+        "2015": 30,
+        "2016": 34,
+        "2017": 54,
+        "2018": 13,
+        "2019": 14,
+        "2020": 32,
+        "2021": 28,
+        "2022": 43,
+        "2023": 18,
+        "2024": 16
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 381,
+          "Feminino": 40,
+          "Não Informado": 1
+        },
+        "raca": {
+          "Não Informada": 366,
+          "Parda": 43,
+          "Branca": 11,
+          "Preta": 2
+        },
+        "idade_media": 32.14463840399002,
+        "meio_empregado": {
+          "Arma de fogo": 378,
+          "Outros meios": 22,
+          "Arma branca": 21,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Canindé",
+      "lat": -4.35162,
+      "lon": -39.3155,
+      "crime_rate": 88,
+      "crimes": {
+        "CVLI": 342,
+        "HOMICIDIO DOLOSO": 329,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 6,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 4,
+        "FEMINICÍDIO": 3
+      },
+      "yearly_data": {
+        "2009": 21,
+        "2010": 19,
+        "2011": 16,
+        "2012": 16,
+        "2013": 22,
+        "2014": 22,
+        "2015": 18,
+        "2016": 18,
+        "2017": 27,
+        "2018": 38,
+        "2019": 15,
+        "2020": 30,
+        "2021": 21,
+        "2022": 11,
+        "2023": 19,
+        "2024": 29
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 316,
+          "Feminino": 26
+        },
+        "raca": {
+          "Não Informada": 289,
+          "Parda": 39,
+          "Branca": 12,
+          "Preta": 2
+        },
+        "idade_media": 30.990384615384617,
+        "meio_empregado": {
+          "Arma de fogo": 245,
+          "Arma branca": 72,
+          "Outros meios": 17,
+          "Meio não informado": 8
+        }
+      }
+    },
+    {
+      "name": "Iguatu",
+      "lat": -6.36281,
+      "lon": -39.2892,
+      "crime_rate": 88,
+      "crimes": {
+        "CVLI": 404,
+        "HOMICIDIO DOLOSO": 390,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 5,
+        "FEMINICÍDIO": 5,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 4
+      },
+      "yearly_data": {
+        "2009": 18,
+        "2010": 27,
+        "2011": 24,
+        "2012": 16,
+        "2013": 23,
+        "2014": 27,
+        "2015": 31,
+        "2016": 30,
+        "2017": 37,
+        "2018": 31,
+        "2019": 15,
+        "2020": 22,
+        "2021": 25,
+        "2022": 31,
+        "2023": 19,
+        "2024": 28
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 365,
+          "Feminino": 38,
+          "Não Informado": 1
+        },
+        "raca": {
+          "Não Informada": 299,
+          "Parda": 71,
+          "Branca": 24,
+          "Preta": 8,
+          "Indígena": 2
+        },
+        "idade_media": 31.206349206349206,
+        "meio_empregado": {
+          "Arma de fogo": 302,
+          "Arma branca": 68,
+          "Outros meios": 31,
+          "Meio não informado": 3
+        }
+      }
+    },
+    {
+      "name": "São Gonçalo do Amarante",
+      "lat": -3.60515,
+      "lon": -38.9726,
+      "crime_rate": 88,
+      "crimes": {
+        "CVLI": 404,
+        "HOMICIDIO DOLOSO": 389,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 9,
+        "FEMINICÍDIO": 4,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2
+      },
+      "yearly_data": {
+        "2009": 22,
+        "2010": 16,
+        "2011": 10,
+        "2012": 18,
+        "2013": 30,
+        "2014": 22,
+        "2015": 26,
+        "2016": 24,
+        "2017": 37,
+        "2018": 35,
+        "2019": 24,
+        "2020": 23,
+        "2021": 18,
+        "2022": 28,
+        "2023": 34,
+        "2024": 37
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 360,
+          "Feminino": 43,
+          "Não Informado": 1
+        },
+        "raca": {
+          "Não Informada": 307,
+          "Parda": 91,
+          "Branca": 5,
+          "Preta": 1
+        },
+        "idade_media": 31.53443526170799,
+        "meio_empregado": {
+          "Arma de fogo": 323,
+          "Arma branca": 54,
+          "Outros meios": 25,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Trairi",
+      "lat": -3.26932,
+      "lon": -39.2681,
+      "crime_rate": 87,
+      "crimes": {
+        "CVLI": 329,
+        "HOMICIDIO DOLOSO": 324,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 3,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 9,
+        "2011": 6,
+        "2012": 12,
+        "2013": 7,
+        "2014": 21,
+        "2015": 15,
+        "2016": 23,
+        "2017": 26,
+        "2018": 31,
+        "2019": 30,
+        "2020": 21,
+        "2021": 22,
+        "2022": 41,
+        "2023": 42,
+        "2024": 20
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 299,
+          "Feminino": 30
+        },
+        "raca": {
+          "Não Informada": 241,
+          "Parda": 74,
+          "Branca": 10,
+          "Preta": 4
+        },
+        "idade_media": 29.57547169811321,
+        "meio_empregado": {
+          "Arma de fogo": 260,
+          "Arma branca": 44,
+          "Outros meios": 24,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Tabuleiro do Norte",
+      "lat": -5.24353,
+      "lon": -38.1282,
+      "crime_rate": 86,
+      "crimes": {
+        "CVLI": 314,
+        "HOMICIDIO DOLOSO": 311,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 12,
+        "2010": 18,
+        "2011": 17,
+        "2012": 22,
+        "2013": 37,
+        "2014": 17,
+        "2015": 28,
+        "2016": 17,
+        "2017": 32,
+        "2018": 13,
+        "2019": 11,
+        "2020": 26,
+        "2021": 25,
+        "2022": 16,
+        "2023": 12,
+        "2024": 11
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 298,
+          "Feminino": 16
+        },
+        "raca": {
+          "Não Informada": 270,
+          "Parda": 33,
+          "Branca": 9,
+          "Preta": 2
+        },
+        "idade_media": 33.739583333333336,
+        "meio_empregado": {
+          "Arma de fogo": 291,
+          "Arma branca": 17,
+          "Outros meios": 5,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Tianguá",
+      "lat": -3.72965,
+      "lon": -40.9923,
+      "crime_rate": 86,
+      "crimes": {
+        "CVLI": 324,
+        "HOMICIDIO DOLOSO": 304,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 9,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 7,
+        "FEMINICÍDIO": 4
+      },
+      "yearly_data": {
+        "2009": 11,
+        "2010": 9,
+        "2011": 8,
+        "2012": 20,
+        "2013": 18,
+        "2014": 20,
+        "2015": 13,
+        "2016": 23,
+        "2017": 10,
+        "2018": 29,
+        "2019": 8,
+        "2020": 20,
+        "2021": 30,
+        "2022": 49,
+        "2023": 24,
+        "2024": 32
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 281,
+          "Feminino": 43
+        },
+        "raca": {
+          "Não Informada": 217,
+          "Parda": 83,
+          "Branca": 15,
+          "Amarela": 5,
+          "Preta": 4
+        },
+        "idade_media": 30.445205479452056,
+        "meio_empregado": {
+          "Arma de fogo": 225,
+          "Arma branca": 62,
+          "Outros meios": 32,
+          "Meio não informado": 5
+        }
+      }
+    },
+    {
+      "name": "Aracati",
+      "lat": -4.55826,
+      "lon": -37.7679,
+      "crime_rate": 85,
+      "crimes": {
+        "CVLI": 302,
+        "HOMICIDIO DOLOSO": 291,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 7,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 3,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 10,
+        "2010": 14,
+        "2011": 13,
+        "2012": 25,
+        "2013": 15,
+        "2014": 22,
+        "2015": 19,
+        "2016": 15,
+        "2017": 29,
+        "2018": 22,
+        "2019": 11,
+        "2020": 17,
+        "2021": 19,
+        "2022": 20,
+        "2023": 22,
+        "2024": 29
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 281,
+          "Feminino": 20,
+          "Não Informado": 1
+        },
+        "raca": {
+          "Não Informada": 224,
+          "Parda": 59,
+          "Branca": 14,
+          "Preta": 5
+        },
+        "idade_media": 30.422535211267604,
+        "meio_empregado": {
+          "Arma de fogo": 249,
+          "Arma branca": 27,
+          "Outros meios": 22,
+          "Meio não informado": 4
+        }
+      }
+    },
+    {
+      "name": "Itarema",
+      "lat": -2.9248,
+      "lon": -39.9167,
+      "crime_rate": 85,
+      "crimes": {
+        "CVLI": 290,
+        "HOMICIDIO DOLOSO": 280,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 5,
+        "FEMINICÍDIO": 4,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 2,
+        "2011": 2,
+        "2012": 10,
+        "2013": 10,
+        "2014": 6,
+        "2015": 15,
+        "2016": 16,
+        "2017": 24,
+        "2018": 49,
+        "2019": 10,
+        "2020": 22,
+        "2021": 19,
+        "2022": 15,
+        "2023": 28,
+        "2024": 59
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 261,
+          "Feminino": 29
+        },
+        "raca": {
+          "Não Informada": 196,
+          "Parda": 83,
+          "Branca": 10,
+          "Preta": 1
+        },
+        "idade_media": 28.451957295373667,
+        "meio_empregado": {
+          "Arma de fogo": 252,
+          "Arma branca": 24,
+          "Outros meios": 12,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Guaiúba",
+      "lat": -4.04057,
+      "lon": -38.6404,
+      "crime_rate": 84,
+      "crimes": {
+        "CVLI": 281,
+        "HOMICIDIO DOLOSO": 277,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2
+      },
+      "yearly_data": {
+        "2009": 6,
+        "2010": 4,
+        "2011": 7,
+        "2012": 5,
+        "2013": 11,
+        "2014": 12,
+        "2015": 12,
+        "2016": 15,
+        "2017": 25,
+        "2018": 25,
+        "2019": 30,
+        "2020": 39,
+        "2021": 26,
+        "2022": 14,
+        "2023": 28,
+        "2024": 22
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 259,
+          "Feminino": 22
+        },
+        "raca": {
+          "Não Informada": 196,
+          "Parda": 70,
+          "Branca": 8,
+          "Preta": 7
+        },
+        "idade_media": 29.5,
+        "meio_empregado": {
+          "Arma de fogo": 254,
+          "Arma branca": 15,
+          "Outros meios": 12
+        }
+      }
+    },
+    {
+      "name": "Itapajé",
+      "lat": -3.68314,
+      "lon": -39.5855,
+      "crime_rate": 84,
+      "crimes": {
+        "CVLI": 285,
+        "HOMICIDIO DOLOSO": 271,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 9,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 4,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 7,
+        "2010": 18,
+        "2011": 11,
+        "2012": 23,
+        "2013": 21,
+        "2014": 37,
+        "2015": 26,
+        "2016": 18,
+        "2017": 24,
+        "2018": 18,
+        "2019": 5,
+        "2020": 10,
+        "2021": 12,
+        "2022": 12,
+        "2023": 23,
+        "2024": 20
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 275,
+          "Feminino": 10
+        },
+        "raca": {
+          "Não Informada": 203,
+          "Parda": 64,
+          "Branca": 9,
+          "Indígena": 8,
+          "Preta": 1
+        },
+        "idade_media": 29.751851851851853,
+        "meio_empregado": {
+          "Arma de fogo": 197,
+          "Arma branca": 69,
+          "Outros meios": 18,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Boa Viagem",
+      "lat": -5.11258,
+      "lon": -39.7337,
+      "crime_rate": 83,
+      "crimes": {
+        "CVLI": 271,
+        "HOMICIDIO DOLOSO": 260,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 6,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 5
+      },
+      "yearly_data": {
+        "2009": 12,
+        "2010": 13,
+        "2011": 16,
+        "2012": 30,
+        "2013": 20,
+        "2014": 17,
+        "2015": 18,
+        "2016": 8,
+        "2017": 12,
+        "2018": 22,
+        "2019": 5,
+        "2020": 6,
+        "2021": 8,
+        "2022": 25,
+        "2023": 31,
+        "2024": 28
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 252,
+          "Feminino": 19
+        },
+        "raca": {
+          "Não Informada": 183,
+          "Parda": 74,
+          "Branca": 11,
+          "Preta": 3
+        },
+        "idade_media": 34.63090128755365,
+        "meio_empregado": {
+          "Arma de fogo": 221,
+          "Arma branca": 39,
+          "Outros meios": 9,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Quixeré",
+      "lat": -5.07148,
+      "lon": -37.9802,
+      "crime_rate": 83,
+      "crimes": {
+        "CVLI": 257,
+        "HOMICIDIO DOLOSO": 254,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2009": 5,
+        "2010": 10,
+        "2011": 17,
+        "2012": 11,
+        "2013": 27,
+        "2014": 21,
+        "2015": 22,
+        "2016": 20,
+        "2017": 25,
+        "2018": 15,
+        "2019": 11,
+        "2020": 14,
+        "2021": 25,
+        "2022": 16,
+        "2023": 9,
+        "2024": 9
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 244,
+          "Feminino": 13
+        },
+        "raca": {
+          "Não Informada": 212,
+          "Parda": 30,
+          "Branca": 14,
+          "Preta": 1
+        },
+        "idade_media": 29.45267489711934,
+        "meio_empregado": {
+          "Arma de fogo": 233,
+          "Arma branca": 15,
+          "Outros meios": 9
+        }
+      }
+    },
+    {
+      "name": "Barbalha",
+      "lat": -7.2982,
+      "lon": -39.3021,
+      "crime_rate": 82,
+      "crimes": {
+        "CVLI": 252,
+        "HOMICIDIO DOLOSO": 240,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 6,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 4,
+        "FEMINICÍDIO": 2
+      },
+      "yearly_data": {
+        "2009": 5,
+        "2010": 10,
+        "2011": 17,
+        "2012": 28,
+        "2013": 22,
+        "2014": 18,
+        "2015": 25,
+        "2016": 13,
+        "2017": 22,
+        "2018": 13,
+        "2019": 8,
+        "2020": 15,
+        "2021": 16,
+        "2022": 8,
+        "2023": 15,
+        "2024": 17
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 234,
+          "Feminino": 18
+        },
+        "raca": {
+          "Não Informada": 174,
+          "Parda": 61,
+          "Branca": 11,
+          "Preta": 5,
+          "Amarela": 1
+        },
+        "idade_media": 31.466101694915253,
+        "meio_empregado": {
+          "Arma de fogo": 203,
+          "Arma branca": 29,
+          "Outros meios": 18,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Quixeramobim",
+      "lat": -5.19067,
+      "lon": -39.2889,
+      "crime_rate": 82,
+      "crimes": {
+        "CVLI": 256,
+        "HOMICIDIO DOLOSO": 245,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 7,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "FEMINICÍDIO": 2
+      },
+      "yearly_data": {
+        "2009": 7,
+        "2010": 22,
+        "2011": 17,
+        "2012": 12,
+        "2013": 19,
+        "2014": 22,
+        "2015": 26,
+        "2016": 22,
+        "2017": 20,
+        "2018": 33,
+        "2019": 12,
+        "2020": 17,
+        "2021": 6,
+        "2022": 5,
+        "2023": 6,
+        "2024": 10
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 232,
+          "Feminino": 24
+        },
+        "raca": {
+          "Não Informada": 217,
+          "Parda": 38,
+          "Branca": 1
+        },
+        "idade_media": 33.278481012658226,
+        "meio_empregado": {
+          "Arma de fogo": 167,
+          "Arma branca": 69,
+          "Outros meios": 19,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Pentecoste",
+      "lat": -3.79274,
+      "lon": -39.2692,
+      "crime_rate": 81,
+      "crimes": {
+        "CVLI": 247,
+        "HOMICIDIO DOLOSO": 235,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 8,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "FEMINICÍDIO": 2
+      },
+      "yearly_data": {
+        "2009": 7,
+        "2010": 9,
+        "2011": 19,
+        "2012": 21,
+        "2013": 28,
+        "2014": 11,
+        "2015": 10,
+        "2016": 13,
+        "2017": 10,
+        "2018": 24,
+        "2019": 4,
+        "2020": 14,
+        "2021": 17,
+        "2022": 14,
+        "2023": 21,
+        "2024": 25
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 228,
+          "Feminino": 18,
+          "Não Informado": 1
+        },
+        "raca": {
+          "Não Informada": 194,
+          "Parda": 47,
+          "Branca": 4,
+          "Preta": 2
+        },
+        "idade_media": 31.744588744588743,
+        "meio_empregado": {
+          "Arma de fogo": 198,
+          "Arma branca": 34,
+          "Outros meios": 15
+        }
+      }
+    },
+    {
+      "name": "Acopiara",
+      "lat": -6.08911,
+      "lon": -39.448,
+      "crime_rate": 80,
+      "crimes": {
+        "CVLI": 244,
+        "HOMICIDIO DOLOSO": 237,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 4,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 17,
+        "2010": 17,
+        "2011": 16,
+        "2012": 15,
+        "2013": 23,
+        "2014": 9,
+        "2015": 17,
+        "2016": 11,
+        "2017": 28,
+        "2018": 26,
+        "2019": 14,
+        "2020": 9,
+        "2021": 7,
+        "2022": 10,
+        "2023": 8,
+        "2024": 17
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 216,
+          "Feminino": 28
+        },
+        "raca": {
+          "Não Informada": 205,
+          "Parda": 25,
+          "Branca": 13,
+          "Indígena": 1
+        },
+        "idade_media": 37.73394495412844,
+        "meio_empregado": {
+          "Arma de fogo": 181,
+          "Arma branca": 43,
+          "Outros meios": 16,
+          "Meio não informado": 4
+        }
+      }
+    },
+    {
+      "name": "Icó",
+      "lat": -6.39627,
+      "lon": -38.8554,
+      "crime_rate": 80,
+      "crimes": {
+        "CVLI": 240,
+        "HOMICIDIO DOLOSO": 230,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 6,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "FEMINICÍDIO": 2
+      },
+      "yearly_data": {
+        "2009": 8,
+        "2010": 16,
+        "2011": 15,
+        "2012": 16,
+        "2013": 22,
+        "2014": 23,
+        "2015": 19,
+        "2016": 18,
+        "2017": 22,
+        "2018": 20,
+        "2019": 5,
+        "2020": 9,
+        "2021": 13,
+        "2022": 8,
+        "2023": 10,
+        "2024": 16
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 223,
+          "Feminino": 17
+        },
+        "raca": {
+          "Não Informada": 212,
+          "Parda": 19,
+          "Branca": 7,
+          "Preta": 2
+        },
+        "idade_media": 35.275555555555556,
+        "meio_empregado": {
+          "Arma de fogo": 194,
+          "Arma branca": 29,
+          "Outros meios": 12,
+          "Meio não informado": 5
+        }
+      }
+    },
+    {
+      "name": "Crateús",
+      "lat": -5.16768,
+      "lon": -40.6536,
+      "crime_rate": 79,
+      "crimes": {
+        "CVLI": 237,
+        "HOMICIDIO DOLOSO": 222,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 6,
+        "FEMINICÍDIO": 6,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 3
+      },
+      "yearly_data": {
+        "2009": 12,
+        "2010": 9,
+        "2011": 10,
+        "2012": 12,
+        "2013": 15,
+        "2014": 17,
+        "2015": 25,
+        "2016": 18,
+        "2017": 29,
+        "2018": 13,
+        "2019": 5,
+        "2020": 9,
+        "2021": 7,
+        "2022": 16,
+        "2023": 21,
+        "2024": 19
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 208,
+          "Feminino": 29
+        },
+        "raca": {
+          "Não Informada": 183,
+          "Parda": 45,
+          "Branca": 7,
+          "Preta": 1,
+          "Indígena": 1
+        },
+        "idade_media": 31.75813953488372,
+        "meio_empregado": {
+          "Arma de fogo": 130,
+          "Arma branca": 67,
+          "Outros meios": 38,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Beberibe",
+      "lat": -4.17741,
+      "lon": -38.1271,
+      "crime_rate": 78,
+      "crimes": {
+        "CVLI": 226,
+        "HOMICIDIO DOLOSO": 214,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 7,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 3,
+        "FEMINICÍDIO": 2
+      },
+      "yearly_data": {
+        "2009": 4,
+        "2010": 6,
+        "2011": 7,
+        "2012": 9,
+        "2013": 14,
+        "2014": 24,
+        "2015": 17,
+        "2016": 6,
+        "2017": 20,
+        "2018": 15,
+        "2019": 9,
+        "2020": 19,
+        "2021": 23,
+        "2022": 16,
+        "2023": 17,
+        "2024": 20
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 216,
+          "Feminino": 10
+        },
+        "raca": {
+          "Não Informada": 181,
+          "Parda": 32,
+          "Branca": 10,
+          "Preta": 3
+        },
+        "idade_media": 33.467592592592595,
+        "meio_empregado": {
+          "Arma de fogo": 181,
+          "Arma branca": 29,
+          "Outros meios": 15,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Chorozinho",
+      "lat": -4.28873,
+      "lon": -38.4986,
+      "crime_rate": 78,
+      "crimes": {
+        "CVLI": 227,
+        "HOMICIDIO DOLOSO": 220,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 6,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 10,
+        "2010": 7,
+        "2011": 2,
+        "2012": 5,
+        "2013": 17,
+        "2014": 14,
+        "2015": 19,
+        "2016": 10,
+        "2017": 21,
+        "2018": 22,
+        "2019": 25,
+        "2020": 19,
+        "2021": 28,
+        "2022": 16,
+        "2023": 5,
+        "2024": 7
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 209,
+          "Feminino": 18
+        },
+        "raca": {
+          "Não Informada": 167,
+          "Parda": 47,
+          "Branca": 10,
+          "Amarela": 2,
+          "Preta": 1
+        },
+        "idade_media": 32.64114832535885,
+        "meio_empregado": {
+          "Arma de fogo": 200,
+          "Arma branca": 17,
+          "Outros meios": 7,
+          "Meio não informado": 3
+        }
+      }
+    },
+    {
+      "name": "Pedra Branca",
+      "lat": -5.45341,
+      "lon": -39.7078,
+      "crime_rate": 78,
+      "crimes": {
+        "CVLI": 227,
+        "HOMICIDIO DOLOSO": 215,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 8,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "FEMINICÍDIO": 2
+      },
+      "yearly_data": {
+        "2009": 8,
+        "2010": 14,
+        "2011": 11,
+        "2012": 13,
+        "2013": 24,
+        "2014": 19,
+        "2015": 26,
+        "2016": 17,
+        "2017": 14,
+        "2018": 16,
+        "2019": 7,
+        "2020": 5,
+        "2021": 11,
+        "2022": 14,
+        "2023": 9,
+        "2024": 19
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 208,
+          "Feminino": 19
+        },
+        "raca": {
+          "Não Informada": 173,
+          "Parda": 36,
+          "Branca": 16,
+          "Indígena": 2
+        },
+        "idade_media": 32.52173913043478,
+        "meio_empregado": {
+          "Arma de fogo": 167,
+          "Arma branca": 43,
+          "Outros meios": 16,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Baturité",
+      "lat": -4.32598,
+      "lon": -38.8812,
+      "crime_rate": 77,
+      "crimes": {
+        "CVLI": 206,
+        "HOMICIDIO DOLOSO": 197,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 5,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 4
+      },
+      "yearly_data": {
+        "2009": 14,
+        "2010": 16,
+        "2011": 5,
+        "2012": 19,
+        "2013": 19,
+        "2014": 14,
+        "2015": 18,
+        "2016": 14,
+        "2017": 9,
+        "2018": 7,
+        "2019": 4,
+        "2020": 16,
+        "2021": 13,
+        "2022": 11,
+        "2023": 9,
+        "2024": 18
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 186,
+          "Feminino": 20
+        },
+        "raca": {
+          "Não Informada": 166,
+          "Parda": 31,
+          "Branca": 6,
+          "Preta": 3
+        },
+        "idade_media": 32.939890710382514,
+        "meio_empregado": {
+          "Arma de fogo": 142,
+          "Arma branca": 50,
+          "Outros meios": 13,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Paraipaba",
+      "lat": -3.43799,
+      "lon": -39.1479,
+      "crime_rate": 77,
+      "crimes": {
+        "CVLI": 220,
+        "HOMICIDIO DOLOSO": 208,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 9,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2010": 6,
+        "2011": 12,
+        "2012": 10,
+        "2013": 9,
+        "2014": 13,
+        "2015": 20,
+        "2016": 22,
+        "2017": 36,
+        "2018": 14,
+        "2019": 5,
+        "2020": 21,
+        "2021": 19,
+        "2022": 6,
+        "2023": 14,
+        "2024": 12
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 214,
+          "Feminino": 6
+        },
+        "raca": {
+          "Não Informada": 198,
+          "Parda": 20,
+          "Preta": 2
+        },
+        "idade_media": 30.38862559241706,
+        "meio_empregado": {
+          "Arma de fogo": 194,
+          "Arma branca": 18,
+          "Outros meios": 6,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Forquilha",
+      "lat": -3.79945,
+      "lon": -40.2634,
+      "crime_rate": 76,
+      "crimes": {
+        "CVLI": 201,
+        "HOMICIDIO DOLOSO": 200,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2010": 3,
+        "2011": 3,
+        "2012": 6,
+        "2014": 2,
+        "2015": 5,
+        "2016": 5,
+        "2017": 10,
+        "2018": 17,
+        "2019": 10,
+        "2020": 30,
+        "2021": 30,
+        "2022": 24,
+        "2023": 30,
+        "2024": 25
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 192,
+          "Feminino": 9
+        },
+        "raca": {
+          "Não Informada": 142,
+          "Parda": 47,
+          "Branca": 9,
+          "Preta": 3
+        },
+        "idade_media": 28.405128205128204,
+        "meio_empregado": {
+          "Arma de fogo": 172,
+          "Arma branca": 19,
+          "Outros meios": 10
+        }
+      }
+    },
+    {
+      "name": "Senador Pompeu",
+      "lat": -5.58244,
+      "lon": -39.3704,
+      "crime_rate": 76,
+      "crimes": {
+        "CVLI": 200,
+        "HOMICIDIO DOLOSO": 197,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 9,
+        "2010": 16,
+        "2011": 6,
+        "2012": 18,
+        "2013": 18,
+        "2014": 13,
+        "2015": 23,
+        "2016": 22,
+        "2017": 22,
+        "2018": 18,
+        "2019": 3,
+        "2020": 4,
+        "2021": 2,
+        "2022": 5,
+        "2023": 10,
+        "2024": 11
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 182,
+          "Feminino": 18
+        },
+        "raca": {
+          "Não Informada": 177,
+          "Parda": 18,
+          "Branca": 5
+        },
+        "idade_media": 33.01648351648352,
+        "meio_empregado": {
+          "Arma de fogo": 166,
+          "Arma branca": 25,
+          "Meio não informado": 5,
+          "Outros meios": 4
+        }
+      }
+    },
+    {
+      "name": "Redenção",
+      "lat": -4.21587,
+      "lon": -38.7277,
+      "crime_rate": 75,
+      "crimes": {
+        "CVLI": 195,
+        "HOMICIDIO DOLOSO": 190,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 4,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 9,
+        "2011": 5,
+        "2012": 9,
+        "2013": 16,
+        "2014": 27,
+        "2015": 22,
+        "2016": 26,
+        "2017": 22,
+        "2018": 17,
+        "2019": 6,
+        "2020": 7,
+        "2021": 11,
+        "2022": 7,
+        "2023": 3,
+        "2024": 5
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 187,
+          "Feminino": 8
+        },
+        "raca": {
+          "Não Informada": 151,
+          "Parda": 41,
+          "Branca": 2,
+          "Preta": 1
+        },
+        "idade_media": 31.345744680851062,
+        "meio_empregado": {
+          "Arma de fogo": 155,
+          "Arma branca": 21,
+          "Outros meios": 11,
+          "Meio não informado": 8
+        }
+      }
+    },
+    {
+      "name": "Amontada",
+      "lat": -3.36017,
+      "lon": -39.8288,
+      "crime_rate": 74,
+      "crimes": {
+        "CVLI": 194,
+        "HOMICIDIO DOLOSO": 187,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 5,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 4,
+        "2010": 7,
+        "2011": 9,
+        "2012": 11,
+        "2013": 8,
+        "2014": 8,
+        "2015": 10,
+        "2016": 9,
+        "2017": 10,
+        "2018": 6,
+        "2019": 10,
+        "2020": 7,
+        "2021": 7,
+        "2022": 11,
+        "2023": 33,
+        "2024": 44
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 186,
+          "Feminino": 8
+        },
+        "raca": {
+          "Não Informada": 139,
+          "Parda": 50,
+          "Branca": 5
+        },
+        "idade_media": 32.795698924731184,
+        "meio_empregado": {
+          "Arma de fogo": 143,
+          "Arma branca": 41,
+          "Outros meios": 9,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "São Benedito",
+      "lat": -4.04713,
+      "lon": -40.8596,
+      "crime_rate": 74,
+      "crimes": {
+        "CVLI": 194,
+        "HOMICIDIO DOLOSO": 177,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 10,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 5,
+        "FEMINICÍDIO": 2
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 4,
+        "2011": 6,
+        "2012": 19,
+        "2013": 10,
+        "2014": 11,
+        "2015": 9,
+        "2016": 12,
+        "2017": 11,
+        "2018": 13,
+        "2019": 8,
+        "2020": 11,
+        "2021": 17,
+        "2022": 24,
+        "2023": 23,
+        "2024": 13
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 174,
+          "Feminino": 20
+        },
+        "raca": {
+          "Não Informada": 119,
+          "Parda": 59,
+          "Branca": 11,
+          "Preta": 4,
+          "Amarela": 1
+        },
+        "idade_media": 32.01704545454545,
+        "meio_empregado": {
+          "Arma de fogo": 102,
+          "Arma branca": 65,
+          "Outros meios": 26,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Camocim",
+      "lat": -2.9005,
+      "lon": -40.8544,
+      "crime_rate": 73,
+      "crimes": {
+        "CVLI": 184,
+        "HOMICIDIO DOLOSO": 172,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 8,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 3,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 9,
+        "2010": 3,
+        "2011": 6,
+        "2012": 7,
+        "2013": 9,
+        "2014": 13,
+        "2015": 11,
+        "2016": 19,
+        "2017": 9,
+        "2018": 12,
+        "2019": 3,
+        "2020": 2,
+        "2021": 8,
+        "2022": 14,
+        "2023": 42,
+        "2024": 17
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 174,
+          "Feminino": 10
+        },
+        "raca": {
+          "Parda": 90,
+          "Não Informada": 83,
+          "Branca": 8,
+          "Preta": 3
+        },
+        "idade_media": 30.188235294117646,
+        "meio_empregado": {
+          "Arma de fogo": 117,
+          "Arma branca": 40,
+          "Outros meios": 25,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Tauá",
+      "lat": -5.98585,
+      "lon": -40.2968,
+      "crime_rate": 73,
+      "crimes": {
+        "CVLI": 189,
+        "HOMICIDIO DOLOSO": 182,
+        "FEMINICÍDIO": 6,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 11,
+        "2010": 15,
+        "2011": 9,
+        "2012": 13,
+        "2013": 8,
+        "2014": 10,
+        "2015": 22,
+        "2016": 22,
+        "2017": 14,
+        "2018": 21,
+        "2019": 5,
+        "2020": 9,
+        "2021": 6,
+        "2022": 2,
+        "2023": 7,
+        "2024": 15
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 163,
+          "Feminino": 26
+        },
+        "raca": {
+          "Não Informada": 126,
+          "Parda": 52,
+          "Branca": 7,
+          "Preta": 4
+        },
+        "idade_media": 33.5,
+        "meio_empregado": {
+          "Arma de fogo": 137,
+          "Arma branca": 36,
+          "Outros meios": 15,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Acaraú",
+      "lat": -2.88769,
+      "lon": -40.1183,
+      "crime_rate": 72,
+      "crimes": {
+        "CVLI": 183,
+        "HOMICIDIO DOLOSO": 174,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 5,
+        "FEMINICÍDIO": 3,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 6,
+        "2010": 7,
+        "2011": 11,
+        "2012": 4,
+        "2013": 11,
+        "2014": 12,
+        "2015": 6,
+        "2016": 11,
+        "2017": 19,
+        "2018": 17,
+        "2019": 9,
+        "2020": 14,
+        "2021": 17,
+        "2022": 17,
+        "2023": 12,
+        "2024": 10
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 160,
+          "Feminino": 23
+        },
+        "raca": {
+          "Não Informada": 130,
+          "Parda": 45,
+          "Branca": 5,
+          "Preta": 2,
+          "Indígena": 1
+        },
+        "idade_media": 33.01169590643275,
+        "meio_empregado": {
+          "Arma de fogo": 121,
+          "Arma branca": 36,
+          "Outros meios": 26
+        }
+      }
+    },
+    {
+      "name": "Jaguaribe",
+      "lat": -5.90213,
+      "lon": -38.6227,
+      "crime_rate": 71,
+      "crimes": {
+        "CVLI": 178,
+        "HOMICIDIO DOLOSO": 174,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 3,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 5,
+        "2010": 10,
+        "2011": 17,
+        "2012": 15,
+        "2013": 16,
+        "2014": 16,
+        "2015": 13,
+        "2016": 16,
+        "2017": 9,
+        "2018": 7,
+        "2019": 2,
+        "2020": 12,
+        "2021": 9,
+        "2022": 10,
+        "2023": 12,
+        "2024": 9
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 158,
+          "Feminino": 20
+        },
+        "raca": {
+          "Não Informada": 109,
+          "Parda": 52,
+          "Branca": 12,
+          "Preta": 5
+        },
+        "idade_media": 32.12352941176471,
+        "meio_empregado": {
+          "Arma de fogo": 153,
+          "Arma branca": 19,
+          "Meio não informado": 3,
+          "Outros meios": 3
+        }
+      }
+    },
+    {
+      "name": "Paracuru",
+      "lat": -3.41436,
+      "lon": -39.03,
+      "crime_rate": 71,
+      "crimes": {
+        "CVLI": 178,
+        "HOMICIDIO DOLOSO": 172,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 3,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 3
+      },
+      "yearly_data": {
+        "2009": 4,
+        "2010": 5,
+        "2011": 7,
+        "2012": 7,
+        "2013": 11,
+        "2014": 12,
+        "2015": 9,
+        "2016": 5,
+        "2017": 17,
+        "2018": 17,
+        "2019": 12,
+        "2020": 7,
+        "2021": 8,
+        "2022": 15,
+        "2023": 16,
+        "2024": 26
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 157,
+          "Feminino": 21
+        },
+        "raca": {
+          "Não Informada": 139,
+          "Parda": 35,
+          "Preta": 2,
+          "Branca": 2
+        },
+        "idade_media": 30.46987951807229,
+        "meio_empregado": {
+          "Arma de fogo": 128,
+          "Arma branca": 29,
+          "Outros meios": 18,
+          "Meio não informado": 3
+        }
+      }
+    },
+    {
+      "name": "Santa Quitéria",
+      "lat": -4.32608,
+      "lon": -40.1523,
+      "crime_rate": 71,
+      "crimes": {
+        "CVLI": 172,
+        "HOMICIDIO DOLOSO": 160,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 8,
+        "FEMINICÍDIO": 4
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 4,
+        "2011": 6,
+        "2012": 12,
+        "2013": 6,
+        "2014": 15,
+        "2015": 8,
+        "2016": 10,
+        "2017": 21,
+        "2018": 30,
+        "2019": 18,
+        "2020": 14,
+        "2021": 7,
+        "2022": 4,
+        "2023": 6,
+        "2024": 8
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 159,
+          "Feminino": 13
+        },
+        "raca": {
+          "Não Informada": 135,
+          "Parda": 34,
+          "Preta": 2,
+          "Branca": 1
+        },
+        "idade_media": 31.896341463414632,
+        "meio_empregado": {
+          "Arma de fogo": 139,
+          "Arma branca": 19,
+          "Outros meios": 14
+        }
+      }
+    },
+    {
+      "name": "Jaguaruana",
+      "lat": -4.83151,
+      "lon": -37.781,
+      "crime_rate": 70,
+      "crimes": {
+        "CVLI": 166,
+        "HOMICIDIO DOLOSO": 152,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 6,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 6,
+        "FEMINICÍDIO": 2
+      },
+      "yearly_data": {
+        "2009": 2,
+        "2010": 3,
+        "2011": 6,
+        "2012": 9,
+        "2013": 23,
+        "2014": 22,
+        "2015": 12,
+        "2016": 11,
+        "2017": 15,
+        "2018": 11,
+        "2019": 4,
+        "2020": 19,
+        "2021": 19,
+        "2022": 6,
+        "2023": 2,
+        "2024": 2
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 152,
+          "Feminino": 14
+        },
+        "raca": {
+          "Não Informada": 121,
+          "Parda": 34,
+          "Branca": 10,
+          "Preta": 1
+        },
+        "idade_media": 30.62420382165605,
+        "meio_empregado": {
+          "Arma de fogo": 136,
+          "Arma branca": 17,
+          "Outros meios": 9,
+          "Meio não informado": 4
+        }
+      }
+    },
+    {
+      "name": "Mombaça",
+      "lat": -5.73844,
+      "lon": -39.63,
+      "crime_rate": 70,
+      "crimes": {
+        "CVLI": 171,
+        "HOMICIDIO DOLOSO": 166,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 3,
+        "FEMINICÍDIO": 2
+      },
+      "yearly_data": {
+        "2009": 17,
+        "2010": 14,
+        "2011": 11,
+        "2012": 12,
+        "2013": 19,
+        "2014": 16,
+        "2015": 11,
+        "2016": 10,
+        "2017": 22,
+        "2018": 7,
+        "2019": 5,
+        "2020": 8,
+        "2021": 5,
+        "2022": 4,
+        "2023": 4,
+        "2024": 6
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 161,
+          "Feminino": 10
+        },
+        "raca": {
+          "Não Informada": 155,
+          "Parda": 13,
+          "Branca": 2,
+          "Preta": 1
+        },
+        "idade_media": 35.284615384615385,
+        "meio_empregado": {
+          "Arma de fogo": 123,
+          "Arma branca": 37,
+          "Outros meios": 8,
+          "Meio não informado": 3
+        }
+      }
+    },
+    {
+      "name": "Brejo Santo",
+      "lat": -7.48469,
+      "lon": -38.9799,
+      "crime_rate": 69,
+      "crimes": {
+        "CVLI": 164,
+        "HOMICIDIO DOLOSO": 158,
+        "FEMINICÍDIO": 4,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 19,
+        "2010": 11,
+        "2011": 10,
+        "2012": 14,
+        "2013": 11,
+        "2014": 6,
+        "2015": 18,
+        "2016": 18,
+        "2017": 9,
+        "2018": 8,
+        "2019": 5,
+        "2020": 3,
+        "2021": 9,
+        "2022": 9,
+        "2023": 6,
+        "2024": 8
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 147,
+          "Feminino": 17
+        },
+        "raca": {
+          "Não Informada": 105,
+          "Parda": 46,
+          "Branca": 8,
+          "Preta": 5
+        },
+        "idade_media": 33.4468085106383,
+        "meio_empregado": {
+          "Arma de fogo": 120,
+          "Arma branca": 25,
+          "Outros meios": 18,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Campos Sales",
+      "lat": -7.06761,
+      "lon": -40.3687,
+      "crime_rate": 69,
+      "crimes": {
+        "CVLI": 165,
+        "HOMICIDIO DOLOSO": 158,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 4,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 3
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 9,
+        "2011": 10,
+        "2012": 8,
+        "2013": 8,
+        "2014": 9,
+        "2015": 17,
+        "2016": 16,
+        "2017": 15,
+        "2018": 8,
+        "2019": 8,
+        "2020": 26,
+        "2021": 11,
+        "2022": 4,
+        "2023": 5,
+        "2024": 8
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 156,
+          "Feminino": 9
+        },
+        "raca": {
+          "Não Informada": 91,
+          "Parda": 49,
+          "Branca": 15,
+          "Preta": 8,
+          "Amarela": 2
+        },
+        "idade_media": 34.81012658227848,
+        "meio_empregado": {
+          "Arma de fogo": 136,
+          "Arma branca": 22,
+          "Outros meios": 7
+        }
+      }
+    },
+    {
+      "name": "Missão Velha",
+      "lat": -7.23522,
+      "lon": -39.143,
+      "crime_rate": 68,
+      "crimes": {
+        "CVLI": 163,
+        "HOMICIDIO DOLOSO": 160,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 6,
+        "2010": 9,
+        "2011": 8,
+        "2012": 13,
+        "2013": 17,
+        "2014": 10,
+        "2015": 10,
+        "2016": 15,
+        "2017": 14,
+        "2018": 13,
+        "2019": 8,
+        "2020": 12,
+        "2021": 12,
+        "2022": 10,
+        "2023": 6
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 152,
+          "Feminino": 11
+        },
+        "raca": {
+          "Não Informada": 111,
+          "Parda": 40,
+          "Preta": 8,
+          "Branca": 4
+        },
+        "idade_media": 31.700680272108844,
+        "meio_empregado": {
+          "Arma de fogo": 125,
+          "Arma branca": 25,
+          "Outros meios": 12,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Aracoiaba",
+      "lat": -4.36872,
+      "lon": -38.8125,
+      "crime_rate": 67,
+      "crimes": {
+        "CVLI": 155,
+        "HOMICIDIO DOLOSO": 151,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 3,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 7,
+        "2010": 4,
+        "2011": 4,
+        "2012": 3,
+        "2013": 4,
+        "2014": 6,
+        "2015": 9,
+        "2016": 11,
+        "2017": 14,
+        "2018": 5,
+        "2019": 15,
+        "2020": 22,
+        "2021": 16,
+        "2022": 12,
+        "2023": 14,
+        "2024": 9
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 148,
+          "Feminino": 7
+        },
+        "raca": {
+          "Não Informada": 102,
+          "Parda": 46,
+          "Branca": 3,
+          "Preta": 3,
+          "Indígena": 1
+        },
+        "idade_media": 32.0354609929078,
+        "meio_empregado": {
+          "Arma de fogo": 120,
+          "Outros meios": 22,
+          "Arma branca": 13
+        }
+      }
+    },
+    {
+      "name": "Ibicuitinga",
+      "lat": -4.96999,
+      "lon": -38.6362,
+      "crime_rate": 67,
+      "crimes": {
+        "CVLI": 149,
+        "HOMICIDIO DOLOSO": 146,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 2,
+        "2010": 4,
+        "2011": 3,
+        "2012": 7,
+        "2013": 8,
+        "2014": 6,
+        "2015": 8,
+        "2016": 19,
+        "2017": 11,
+        "2018": 10,
+        "2019": 3,
+        "2020": 20,
+        "2021": 16,
+        "2022": 8,
+        "2023": 16,
+        "2024": 8
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 138,
+          "Feminino": 11
+        },
+        "raca": {
+          "Não Informada": 131,
+          "Parda": 13,
+          "Branca": 4,
+          "Preta": 1
+        },
+        "idade_media": 30.792857142857144,
+        "meio_empregado": {
+          "Arma de fogo": 136,
+          "Arma branca": 10,
+          "Outros meios": 2,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Ubajara",
+      "lat": -3.85448,
+      "lon": -40.9204,
+      "crime_rate": 66,
+      "crimes": {
+        "CVLI": 140,
+        "HOMICIDIO DOLOSO": 132,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 3,
+        "FEMINICÍDIO": 3,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2
+      },
+      "yearly_data": {
+        "2009": 5,
+        "2010": 3,
+        "2011": 6,
+        "2012": 5,
+        "2013": 15,
+        "2014": 11,
+        "2015": 8,
+        "2016": 4,
+        "2017": 4,
+        "2018": 7,
+        "2019": 4,
+        "2020": 8,
+        "2021": 20,
+        "2022": 10,
+        "2023": 12,
+        "2024": 18
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 125,
+          "Feminino": 15
+        },
+        "raca": {
+          "Não Informada": 94,
+          "Parda": 38,
+          "Branca": 5,
+          "Preta": 2,
+          "Amarela": 1
+        },
+        "idade_media": 30.96153846153846,
+        "meio_empregado": {
+          "Arma de fogo": 91,
+          "Arma branca": 33,
+          "Outros meios": 14,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Viçosa do Ceará",
+      "lat": -3.5667,
+      "lon": -41.0916,
+      "crime_rate": 66,
+      "crimes": {
+        "CVLI": 141,
+        "HOMICIDIO DOLOSO": 131,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 6,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "FEMINICÍDIO": 2
+      },
+      "yearly_data": {
+        "2009": 9,
+        "2010": 3,
+        "2011": 6,
+        "2012": 7,
+        "2013": 9,
+        "2014": 6,
+        "2015": 4,
+        "2016": 8,
+        "2017": 6,
+        "2018": 18,
+        "2019": 3,
+        "2020": 6,
+        "2021": 12,
+        "2022": 11,
+        "2023": 15,
+        "2024": 18
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 115,
+          "Feminino": 26
+        },
+        "raca": {
+          "Não Informada": 107,
+          "Parda": 27,
+          "Branca": 7
+        },
+        "idade_media": 31.90625,
+        "meio_empregado": {
+          "Arma de fogo": 74,
+          "Arma branca": 52,
+          "Outros meios": 12,
+          "Meio não informado": 3
+        }
+      }
+    },
+    {
+      "name": "Caridade",
+      "lat": -4.22514,
+      "lon": -39.1912,
+      "crime_rate": 65,
+      "crimes": {
+        "CVLI": 134,
+        "HOMICIDIO DOLOSO": 128,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 5,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 11,
+        "2011": 11,
+        "2012": 10,
+        "2013": 5,
+        "2014": 7,
+        "2015": 6,
+        "2016": 6,
+        "2017": 9,
+        "2018": 12,
+        "2019": 9,
+        "2020": 15,
+        "2021": 12,
+        "2022": 6,
+        "2023": 6,
+        "2024": 6
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 121,
+          "Feminino": 13
+        },
+        "raca": {
+          "Não Informada": 100,
+          "Parda": 29,
+          "Branca": 3,
+          "Preta": 2
+        },
+        "idade_media": 33.54471544715447,
+        "meio_empregado": {
+          "Arma de fogo": 102,
+          "Arma branca": 21,
+          "Outros meios": 7,
+          "Meio não informado": 4
+        }
+      }
+    },
+    {
+      "name": "Mauriti",
+      "lat": -7.38597,
+      "lon": -38.7708,
+      "crime_rate": 65,
+      "crimes": {
+        "CVLI": 133,
+        "HOMICIDIO DOLOSO": 128,
+        "FEMINICÍDIO": 3,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2
+      },
+      "yearly_data": {
+        "2009": 9,
+        "2010": 10,
+        "2011": 6,
+        "2012": 6,
+        "2013": 4,
+        "2014": 5,
+        "2015": 10,
+        "2016": 11,
+        "2017": 13,
+        "2018": 15,
+        "2019": 9,
+        "2020": 8,
+        "2021": 4,
+        "2022": 10,
+        "2023": 6,
+        "2024": 7
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 120,
+          "Feminino": 13
+        },
+        "raca": {
+          "Não Informada": 88,
+          "Parda": 31,
+          "Branca": 10,
+          "Preta": 3,
+          "Amarela": 1
+        },
+        "idade_media": 32.391666666666666,
+        "meio_empregado": {
+          "Arma de fogo": 89,
+          "Arma branca": 34,
+          "Outros meios": 10
+        }
+      }
+    },
+    {
+      "name": "Alto Santo",
+      "lat": -5.50894,
+      "lon": -38.2743,
+      "crime_rate": 64,
+      "crimes": {
+        "CVLI": 130,
+        "HOMICIDIO DOLOSO": 128,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2009": 6,
+        "2010": 5,
+        "2011": 1,
+        "2012": 8,
+        "2013": 5,
+        "2014": 6,
+        "2015": 9,
+        "2016": 5,
+        "2017": 9,
+        "2018": 2,
+        "2019": 11,
+        "2020": 13,
+        "2021": 13,
+        "2022": 15,
+        "2023": 12,
+        "2024": 10
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 115,
+          "Feminino": 15
+        },
+        "raca": {
+          "Não Informada": 81,
+          "Parda": 43,
+          "Branca": 6
+        },
+        "idade_media": 31.57017543859649,
+        "meio_empregado": {
+          "Arma de fogo": 104,
+          "Arma branca": 20,
+          "Outros meios": 6
+        }
+      }
+    },
+    {
+      "name": "Jaguaretama",
+      "lat": -5.6051,
+      "lon": -38.7639,
+      "crime_rate": 64,
+      "crimes": {
+        "CVLI": 131,
+        "HOMICIDIO DOLOSO": 129,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2009": 2,
+        "2010": 8,
+        "2011": 3,
+        "2012": 7,
+        "2013": 7,
+        "2014": 15,
+        "2015": 14,
+        "2016": 15,
+        "2017": 5,
+        "2018": 7,
+        "2019": 2,
+        "2020": 6,
+        "2021": 10,
+        "2022": 10,
+        "2023": 7,
+        "2024": 13
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 112,
+          "Feminino": 17,
+          "Não Informado": 2
+        },
+        "raca": {
+          "Não Informada": 87,
+          "Parda": 35,
+          "Branca": 7,
+          "Preta": 2
+        },
+        "idade_media": 31.365853658536587,
+        "meio_empregado": {
+          "Arma de fogo": 118,
+          "Arma branca": 7,
+          "Meio não informado": 3,
+          "Outros meios": 3
+        }
+      }
+    },
+    {
+      "name": "Marco",
+      "lat": -3.1285,
+      "lon": -40.1582,
+      "crime_rate": 63,
+      "crimes": {
+        "CVLI": 129,
+        "HOMICIDIO DOLOSO": 122,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 5,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 2,
+        "2010": 1,
+        "2011": 3,
+        "2012": 4,
+        "2013": 3,
+        "2014": 8,
+        "2015": 8,
+        "2016": 20,
+        "2017": 18,
+        "2018": 18,
+        "2019": 7,
+        "2020": 11,
+        "2021": 10,
+        "2022": 4,
+        "2023": 7,
+        "2024": 5
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 123,
+          "Feminino": 6
+        },
+        "raca": {
+          "Não Informada": 84,
+          "Parda": 35,
+          "Branca": 8,
+          "Preta": 2
+        },
+        "idade_media": 30.201612903225808,
+        "meio_empregado": {
+          "Arma de fogo": 105,
+          "Arma branca": 17,
+          "Outros meios": 6,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Barreira",
+      "lat": -4.28921,
+      "lon": -38.6429,
+      "crime_rate": 62,
+      "crimes": {
+        "CVLI": 127,
+        "HOMICIDIO DOLOSO": 124,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 6,
+        "2011": 3,
+        "2012": 2,
+        "2013": 7,
+        "2014": 6,
+        "2015": 10,
+        "2016": 18,
+        "2017": 22,
+        "2018": 16,
+        "2019": 6,
+        "2020": 7,
+        "2021": 6,
+        "2022": 7,
+        "2023": 8
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 117,
+          "Feminino": 10
+        },
+        "raca": {
+          "Não Informada": 91,
+          "Parda": 31,
+          "Branca": 5
+        },
+        "idade_media": 32.2436974789916,
+        "meio_empregado": {
+          "Arma de fogo": 105,
+          "Outros meios": 12,
+          "Arma branca": 10
+        }
+      }
+    },
+    {
+      "name": "Varjota",
+      "lat": -4.19387,
+      "lon": -40.4741,
+      "crime_rate": 62,
+      "crimes": {
+        "CVLI": 127,
+        "HOMICIDIO DOLOSO": 123,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2
+      },
+      "yearly_data": {
+        "2009": 5,
+        "2010": 7,
+        "2011": 8,
+        "2012": 1,
+        "2013": 3,
+        "2014": 4,
+        "2015": 3,
+        "2016": 5,
+        "2017": 18,
+        "2018": 22,
+        "2019": 5,
+        "2020": 9,
+        "2021": 7,
+        "2022": 8,
+        "2023": 11,
+        "2024": 11
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 111,
+          "Feminino": 16
+        },
+        "raca": {
+          "Não Informada": 81,
+          "Parda": 42,
+          "Branca": 3,
+          "Amarela": 1
+        },
+        "idade_media": 30.388429752066116,
+        "meio_empregado": {
+          "Arma de fogo": 99,
+          "Arma branca": 16,
+          "Outros meios": 11,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Itapiúna",
+      "lat": -4.55516,
+      "lon": -38.9281,
+      "crime_rate": 61,
+      "crimes": {
+        "CVLI": 123,
+        "HOMICIDIO DOLOSO": 121,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 2,
+        "2010": 3,
+        "2011": 6,
+        "2012": 5,
+        "2013": 7,
+        "2014": 15,
+        "2015": 12,
+        "2016": 10,
+        "2017": 9,
+        "2018": 16,
+        "2019": 4,
+        "2020": 5,
+        "2021": 4,
+        "2022": 7,
+        "2023": 8,
+        "2024": 10
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 114,
+          "Feminino": 9
+        },
+        "raca": {
+          "Não Informada": 91,
+          "Parda": 28,
+          "Preta": 2,
+          "Branca": 2
+        },
+        "idade_media": 33.477064220183486,
+        "meio_empregado": {
+          "Arma de fogo": 101,
+          "Arma branca": 17,
+          "Outros meios": 5
+        }
+      }
+    },
+    {
+      "name": "São João do Jaguaribe",
+      "lat": -5.27516,
+      "lon": -38.2694,
+      "crime_rate": 61,
+      "crimes": {
+        "CVLI": 123,
+        "HOMICIDIO DOLOSO": 118,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 3,
+        "FEMINICÍDIO": 2
+      },
+      "yearly_data": {
+        "2009": 2,
+        "2010": 3,
+        "2011": 2,
+        "2012": 5,
+        "2013": 11,
+        "2014": 4,
+        "2015": 5,
+        "2016": 14,
+        "2017": 5,
+        "2019": 8,
+        "2020": 19,
+        "2021": 23,
+        "2022": 9,
+        "2023": 12,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 104,
+          "Feminino": 19
+        },
+        "raca": {
+          "Não Informada": 96,
+          "Parda": 15,
+          "Branca": 12
+        },
+        "idade_media": 36.00869565217391,
+        "meio_empregado": {
+          "Arma de fogo": 115,
+          "Arma branca": 6,
+          "Outros meios": 2
+        }
+      }
+    },
+    {
+      "name": "Jijoca de Jericoacoara",
+      "lat": -2.79331,
+      "lon": -40.5127,
+      "crime_rate": 60,
+      "crimes": {
+        "CVLI": 119,
+        "HOMICIDIO DOLOSO": 115,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2
+      },
+      "yearly_data": {
+        "2010": 8,
+        "2011": 1,
+        "2012": 3,
+        "2013": 2,
+        "2014": 11,
+        "2015": 3,
+        "2016": 13,
+        "2017": 9,
+        "2018": 11,
+        "2019": 5,
+        "2020": 6,
+        "2021": 13,
+        "2022": 16,
+        "2023": 6,
+        "2024": 12
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 112,
+          "Feminino": 7
+        },
+        "raca": {
+          "Não Informada": 62,
+          "Parda": 43,
+          "Branca": 11,
+          "Preta": 3
+        },
+        "idade_media": 31.775862068965516,
+        "meio_empregado": {
+          "Arma de fogo": 96,
+          "Arma branca": 15,
+          "Outros meios": 8
+        }
+      }
+    },
+    {
+      "name": "Massapê",
+      "lat": -3.52364,
+      "lon": -40.3423,
+      "crime_rate": 60,
+      "crimes": {
+        "CVLI": 119,
+        "HOMICIDIO DOLOSO": 110,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 7,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2
+      },
+      "yearly_data": {
+        "2009": 5,
+        "2010": 4,
+        "2011": 5,
+        "2012": 6,
+        "2013": 7,
+        "2014": 12,
+        "2015": 12,
+        "2016": 2,
+        "2017": 14,
+        "2018": 13,
+        "2019": 4,
+        "2020": 9,
+        "2021": 9,
+        "2022": 8,
+        "2023": 5,
+        "2024": 4
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 111,
+          "Feminino": 8
+        },
+        "raca": {
+          "Não Informada": 87,
+          "Parda": 25,
+          "Branca": 4,
+          "Preta": 2,
+          "Amarela": 1
+        },
+        "idade_media": 29.186915887850468,
+        "meio_empregado": {
+          "Arma de fogo": 83,
+          "Arma branca": 23,
+          "Outros meios": 11,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Acarape",
+      "lat": -4.22083,
+      "lon": -38.7055,
+      "crime_rate": 59,
+      "crimes": {
+        "CVLI": 117,
+        "HOMICIDIO DOLOSO": 117
+      },
+      "yearly_data": {
+        "2009": 4,
+        "2010": 9,
+        "2011": 8,
+        "2012": 7,
+        "2013": 9,
+        "2014": 6,
+        "2015": 12,
+        "2016": 7,
+        "2017": 12,
+        "2018": 8,
+        "2019": 6,
+        "2020": 14,
+        "2021": 2,
+        "2022": 4,
+        "2023": 3,
+        "2024": 6
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 111,
+          "Feminino": 6
+        },
+        "raca": {
+          "Não Informada": 95,
+          "Parda": 20,
+          "Branca": 1,
+          "Preta": 1
+        },
+        "idade_media": 30.598130841121495,
+        "meio_empregado": {
+          "Arma de fogo": 92,
+          "Arma branca": 17,
+          "Outros meios": 7,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Jucás",
+      "lat": -6.51523,
+      "lon": -39.5187,
+      "crime_rate": 59,
+      "crimes": {
+        "CVLI": 118,
+        "HOMICIDIO DOLOSO": 114,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 3,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 6,
+        "2010": 1,
+        "2011": 2,
+        "2012": 5,
+        "2013": 10,
+        "2014": 7,
+        "2015": 9,
+        "2016": 13,
+        "2017": 13,
+        "2018": 12,
+        "2019": 2,
+        "2020": 10,
+        "2021": 11,
+        "2022": 7,
+        "2023": 7,
+        "2024": 3
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 111,
+          "Feminino": 7
+        },
+        "raca": {
+          "Não Informada": 96,
+          "Parda": 16,
+          "Branca": 5,
+          "Preta": 1
+        },
+        "idade_media": 32.93577981651376,
+        "meio_empregado": {
+          "Arma de fogo": 89,
+          "Arma branca": 15,
+          "Outros meios": 12,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Caririaçu",
+      "lat": -7.02808,
+      "lon": -39.2828,
+      "crime_rate": 58,
+      "crimes": {
+        "CVLI": 108,
+        "HOMICIDIO DOLOSO": 103,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 3,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2
+      },
+      "yearly_data": {
+        "2009": 10,
+        "2010": 9,
+        "2011": 9,
+        "2012": 11,
+        "2013": 10,
+        "2014": 7,
+        "2015": 5,
+        "2016": 10,
+        "2017": 9,
+        "2018": 9,
+        "2019": 3,
+        "2020": 2,
+        "2022": 2,
+        "2023": 3,
+        "2024": 9
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 103,
+          "Feminino": 5
+        },
+        "raca": {
+          "Não Informada": 86,
+          "Parda": 18,
+          "Branca": 3,
+          "Preta": 1
+        },
+        "idade_media": 33.91752577319588,
+        "meio_empregado": {
+          "Arma de fogo": 85,
+          "Outros meios": 12,
+          "Arma branca": 10,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Granja",
+      "lat": -3.12788,
+      "lon": -40.8372,
+      "crime_rate": 58,
+      "crimes": {
+        "CVLI": 113,
+        "HOMICIDIO DOLOSO": 108,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 3,
+        "FEMINICÍDIO": 2
+      },
+      "yearly_data": {
+        "2009": 10,
+        "2010": 7,
+        "2011": 5,
+        "2012": 8,
+        "2013": 4,
+        "2014": 8,
+        "2015": 8,
+        "2016": 6,
+        "2017": 10,
+        "2018": 7,
+        "2019": 4,
+        "2020": 5,
+        "2021": 6,
+        "2022": 6,
+        "2023": 14,
+        "2024": 5
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 106,
+          "Feminino": 7
+        },
+        "raca": {
+          "Não Informada": 62,
+          "Parda": 36,
+          "Branca": 11,
+          "Preta": 4
+        },
+        "idade_media": 35.02020202020202,
+        "meio_empregado": {
+          "Arma de fogo": 47,
+          "Arma branca": 42,
+          "Outros meios": 22,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Cedro",
+      "lat": -6.60034,
+      "lon": -39.0609,
+      "crime_rate": 57,
+      "crimes": {
+        "CVLI": 107,
+        "HOMICIDIO DOLOSO": 102,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 3,
+        "FEMINICÍDIO": 2
+      },
+      "yearly_data": {
+        "2009": 6,
+        "2010": 5,
+        "2011": 6,
+        "2012": 4,
+        "2013": 5,
+        "2014": 6,
+        "2015": 3,
+        "2016": 2,
+        "2017": 2,
+        "2018": 8,
+        "2020": 17,
+        "2021": 9,
+        "2022": 11,
+        "2023": 9,
+        "2024": 14
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 95,
+          "Feminino": 12
+        },
+        "raca": {
+          "Não Informada": 79,
+          "Parda": 19,
+          "Branca": 6,
+          "Preta": 3
+        },
+        "idade_media": 32.34375,
+        "meio_empregado": {
+          "Arma de fogo": 80,
+          "Arma branca": 19,
+          "Outros meios": 7,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Jaguaribara",
+      "lat": -5.67765,
+      "lon": -38.5359,
+      "crime_rate": 57,
+      "crimes": {
+        "CVLI": 107,
+        "HOMICIDIO DOLOSO": 104,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2010": 8,
+        "2011": 6,
+        "2012": 7,
+        "2013": 4,
+        "2014": 13,
+        "2015": 7,
+        "2016": 4,
+        "2017": 3,
+        "2018": 4,
+        "2019": 7,
+        "2020": 16,
+        "2021": 9,
+        "2022": 9,
+        "2023": 5,
+        "2024": 5
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 101,
+          "Feminino": 6
+        },
+        "raca": {
+          "Não Informada": 71,
+          "Parda": 27,
+          "Branca": 7,
+          "Preta": 2
+        },
+        "idade_media": 30.096153846153847,
+        "meio_empregado": {
+          "Arma de fogo": 99,
+          "Arma branca": 6,
+          "Meio não informado": 1,
+          "Outros meios": 1
+        }
+      }
+    },
+    {
+      "name": "Santana do Acaraú",
+      "lat": -3.46144,
+      "lon": -40.2118,
+      "crime_rate": 56,
+      "crimes": {
+        "CVLI": 106,
+        "HOMICIDIO DOLOSO": 102,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 4,
+        "2010": 4,
+        "2011": 4,
+        "2012": 2,
+        "2013": 3,
+        "2014": 5,
+        "2015": 3,
+        "2016": 3,
+        "2017": 8,
+        "2018": 17,
+        "2019": 10,
+        "2020": 15,
+        "2021": 19,
+        "2022": 3,
+        "2023": 3,
+        "2024": 3
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 100,
+          "Feminino": 6
+        },
+        "raca": {
+          "Não Informada": 72,
+          "Parda": 27,
+          "Preta": 5,
+          "Branca": 2
+        },
+        "idade_media": 31.2,
+        "meio_empregado": {
+          "Arma de fogo": 75,
+          "Arma branca": 23,
+          "Outros meios": 7,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Banabuiú",
+      "lat": -5.30454,
+      "lon": -38.9132,
+      "crime_rate": 55,
+      "crimes": {
+        "CVLI": 105,
+        "HOMICIDIO DOLOSO": 100,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 5
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 6,
+        "2011": 3,
+        "2012": 8,
+        "2013": 6,
+        "2014": 7,
+        "2015": 7,
+        "2016": 5,
+        "2017": 5,
+        "2018": 12,
+        "2019": 15,
+        "2020": 5,
+        "2021": 4,
+        "2022": 5,
+        "2023": 4,
+        "2024": 10
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 98,
+          "Feminino": 6,
+          "Não Informado": 1
+        },
+        "raca": {
+          "Não Informada": 78,
+          "Parda": 25,
+          "Preta": 1,
+          "Branca": 1
+        },
+        "idade_media": 33.22105263157895,
+        "meio_empregado": {
+          "Arma de fogo": 80,
+          "Arma branca": 18,
+          "Outros meios": 6,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Parambu",
+      "lat": -6.20768,
+      "lon": -40.6905,
+      "crime_rate": 55,
+      "crimes": {
+        "CVLI": 105,
+        "HOMICIDIO DOLOSO": 100,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 5,
+        "2010": 4,
+        "2011": 7,
+        "2012": 6,
+        "2013": 4,
+        "2014": 14,
+        "2015": 6,
+        "2016": 11,
+        "2017": 14,
+        "2018": 11,
+        "2019": 6,
+        "2020": 3,
+        "2021": 5,
+        "2022": 2,
+        "2023": 4,
+        "2024": 3
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 96,
+          "Feminino": 9
+        },
+        "raca": {
+          "Não Informada": 78,
+          "Parda": 18,
+          "Branca": 5,
+          "Preta": 4
+        },
+        "idade_media": 38.395604395604394,
+        "meio_empregado": {
+          "Arma de fogo": 81,
+          "Arma branca": 18,
+          "Outros meios": 4,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Coreaú",
+      "lat": -3.5415,
+      "lon": -40.6587,
+      "crime_rate": 54,
+      "crimes": {
+        "CVLI": 104,
+        "HOMICIDIO DOLOSO": 102,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 5,
+        "2011": 6,
+        "2012": 4,
+        "2013": 4,
+        "2014": 4,
+        "2015": 4,
+        "2016": 7,
+        "2017": 12,
+        "2018": 12,
+        "2019": 7,
+        "2020": 8,
+        "2021": 9,
+        "2022": 11,
+        "2023": 7,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 98,
+          "Feminino": 6
+        },
+        "raca": {
+          "Não Informada": 74,
+          "Parda": 23,
+          "Branca": 4,
+          "Preta": 3
+        },
+        "idade_media": 33.888888888888886,
+        "meio_empregado": {
+          "Arma de fogo": 77,
+          "Arma branca": 22,
+          "Outros meios": 5
+        }
+      }
+    },
+    {
+      "name": "Independência",
+      "lat": -5.38789,
+      "lon": -40.3085,
+      "crime_rate": 54,
+      "crimes": {
+        "CVLI": 104,
+        "HOMICIDIO DOLOSO": 98,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 3,
+        "FEMINICÍDIO": 2,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 7,
+        "2010": 1,
+        "2011": 2,
+        "2012": 2,
+        "2013": 2,
+        "2014": 4,
+        "2015": 12,
+        "2016": 6,
+        "2017": 1,
+        "2018": 6,
+        "2019": 7,
+        "2020": 10,
+        "2021": 16,
+        "2022": 13,
+        "2023": 8,
+        "2024": 7
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 95,
+          "Feminino": 9
+        },
+        "raca": {
+          "Não Informada": 82,
+          "Parda": 17,
+          "Preta": 3,
+          "Branca": 2
+        },
+        "idade_media": 35.27368421052632,
+        "meio_empregado": {
+          "Arma de fogo": 73,
+          "Arma branca": 24,
+          "Outros meios": 6,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Orós",
+      "lat": -6.25182,
+      "lon": -38.9053,
+      "crime_rate": 53,
+      "crimes": {
+        "CVLI": 101,
+        "HOMICIDIO DOLOSO": 97,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2
+      },
+      "yearly_data": {
+        "2009": 8,
+        "2010": 6,
+        "2011": 4,
+        "2012": 5,
+        "2013": 6,
+        "2014": 12,
+        "2015": 4,
+        "2016": 11,
+        "2017": 6,
+        "2018": 4,
+        "2019": 7,
+        "2020": 5,
+        "2021": 6,
+        "2022": 3,
+        "2023": 4,
+        "2024": 10
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 92,
+          "Feminino": 9
+        },
+        "raca": {
+          "Não Informada": 90,
+          "Parda": 7,
+          "Branca": 4
+        },
+        "idade_media": 37.976190476190474,
+        "meio_empregado": {
+          "Arma de fogo": 70,
+          "Arma branca": 26,
+          "Outros meios": 3,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Umirim",
+      "lat": -3.67654,
+      "lon": -39.3465,
+      "crime_rate": 53,
+      "crimes": {
+        "CVLI": 99,
+        "HOMICIDIO DOLOSO": 97,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2
+      },
+      "yearly_data": {
+        "2009": 5,
+        "2010": 1,
+        "2011": 4,
+        "2012": 6,
+        "2013": 4,
+        "2014": 9,
+        "2015": 6,
+        "2016": 9,
+        "2017": 6,
+        "2018": 8,
+        "2019": 4,
+        "2020": 9,
+        "2021": 12,
+        "2022": 5,
+        "2023": 5,
+        "2024": 6
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 90,
+          "Feminino": 9
+        },
+        "raca": {
+          "Não Informada": 73,
+          "Parda": 20,
+          "Branca": 4,
+          "Preta": 2
+        },
+        "idade_media": 32.395604395604394,
+        "meio_empregado": {
+          "Arma de fogo": 69,
+          "Arma branca": 22,
+          "Outros meios": 7,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Novo Oriente",
+      "lat": -5.52552,
+      "lon": -40.7713,
+      "crime_rate": 52,
+      "crimes": {
+        "CVLI": 97,
+        "HOMICIDIO DOLOSO": 92,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 5,
+        "2010": 5,
+        "2011": 3,
+        "2012": 2,
+        "2013": 8,
+        "2014": 7,
+        "2015": 15,
+        "2016": 2,
+        "2017": 11,
+        "2018": 9,
+        "2019": 6,
+        "2020": 3,
+        "2021": 6,
+        "2022": 1,
+        "2023": 3,
+        "2024": 11
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 85,
+          "Feminino": 12
+        },
+        "raca": {
+          "Não Informada": 71,
+          "Parda": 20,
+          "Branca": 5,
+          "Preta": 1
+        },
+        "idade_media": 36.51648351648352,
+        "meio_empregado": {
+          "Arma de fogo": 73,
+          "Arma branca": 12,
+          "Outros meios": 11,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Pindoretama",
+      "lat": -4.01584,
+      "lon": -38.3061,
+      "crime_rate": 51,
+      "crimes": {
+        "CVLI": 96,
+        "HOMICIDIO DOLOSO": 93,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2010": 3,
+        "2011": 6,
+        "2012": 3,
+        "2013": 6,
+        "2014": 10,
+        "2015": 7,
+        "2016": 6,
+        "2017": 7,
+        "2018": 4,
+        "2019": 3,
+        "2020": 9,
+        "2021": 6,
+        "2022": 11,
+        "2023": 9,
+        "2024": 5
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 94,
+          "Feminino": 2
+        },
+        "raca": {
+          "Não Informada": 75,
+          "Parda": 18,
+          "Preta": 1,
+          "Indígena": 1,
+          "Branca": 1
+        },
+        "idade_media": 29.52747252747253,
+        "meio_empregado": {
+          "Arma de fogo": 73,
+          "Arma branca": 15,
+          "Outros meios": 8
+        }
+      }
+    },
+    {
+      "name": "São Luís do Curu",
+      "lat": -3.66976,
+      "lon": -39.2391,
+      "crime_rate": 51,
+      "crimes": {
+        "CVLI": 96,
+        "HOMICIDIO DOLOSO": 94,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2
+      },
+      "yearly_data": {
+        "2010": 3,
+        "2011": 8,
+        "2012": 2,
+        "2013": 2,
+        "2014": 6,
+        "2015": 5,
+        "2016": 5,
+        "2017": 10,
+        "2018": 11,
+        "2019": 2,
+        "2020": 13,
+        "2021": 8,
+        "2022": 7,
+        "2023": 9,
+        "2024": 5
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 86,
+          "Feminino": 10
+        },
+        "raca": {
+          "Não Informada": 71,
+          "Parda": 22,
+          "Branca": 2,
+          "Preta": 1
+        },
+        "idade_media": 33.68131868131868,
+        "meio_empregado": {
+          "Arma de fogo": 79,
+          "Arma branca": 11,
+          "Outros meios": 6
+        }
+      }
+    },
+    {
+      "name": "Guaraciaba do Norte",
+      "lat": -4.15814,
+      "lon": -40.7476,
+      "crime_rate": 50,
+      "crimes": {
+        "CVLI": 95,
+        "HOMICIDIO DOLOSO": 91,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 4,
+        "2010": 4,
+        "2011": 4,
+        "2012": 4,
+        "2013": 6,
+        "2014": 6,
+        "2015": 11,
+        "2016": 8,
+        "2017": 5,
+        "2018": 11,
+        "2019": 6,
+        "2020": 3,
+        "2021": 16,
+        "2022": 4,
+        "2023": 1,
+        "2024": 2
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 79,
+          "Feminino": 16
+        },
+        "raca": {
+          "Não Informada": 70,
+          "Parda": 23,
+          "Branca": 2
+        },
+        "idade_media": 32.17857142857143,
+        "meio_empregado": {
+          "Arma de fogo": 56,
+          "Arma branca": 23,
+          "Outros meios": 15,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Irauçuba",
+      "lat": -3.74737,
+      "lon": -39.7843,
+      "crime_rate": 50,
+      "crimes": {
+        "CVLI": 95,
+        "HOMICIDIO DOLOSO": 89,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 3,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 2,
+        "2010": 5,
+        "2011": 6,
+        "2012": 3,
+        "2013": 5,
+        "2014": 7,
+        "2015": 6,
+        "2016": 15,
+        "2017": 15,
+        "2019": 3,
+        "2020": 1,
+        "2021": 5,
+        "2022": 2,
+        "2023": 7,
+        "2024": 13
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 92,
+          "Feminino": 3
+        },
+        "raca": {
+          "Não Informada": 69,
+          "Parda": 20,
+          "Branca": 4,
+          "Preta": 1,
+          "Indígena": 1
+        },
+        "idade_media": 31.11111111111111,
+        "meio_empregado": {
+          "Arma de fogo": 64,
+          "Arma branca": 23,
+          "Outros meios": 8
+        }
+      }
+    },
+    {
+      "name": "Monsenhor Tabosa",
+      "lat": -4.79102,
+      "lon": -40.0646,
+      "crime_rate": 49,
+      "crimes": {
+        "CVLI": 94,
+        "HOMICIDIO DOLOSO": 93,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2009": 4,
+        "2010": 3,
+        "2011": 1,
+        "2012": 5,
+        "2013": 2,
+        "2014": 1,
+        "2015": 3,
+        "2016": 3,
+        "2017": 7,
+        "2018": 4,
+        "2019": 4,
+        "2020": 14,
+        "2021": 25,
+        "2022": 14,
+        "2023": 3,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 83,
+          "Feminino": 11
+        },
+        "raca": {
+          "Não Informada": 75,
+          "Parda": 15,
+          "Branca": 2,
+          "Indígena": 1,
+          "Preta": 1
+        },
+        "idade_media": 32.52873563218391,
+        "meio_empregado": {
+          "Arma de fogo": 71,
+          "Arma branca": 14,
+          "Outros meios": 7,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Uruburetama",
+      "lat": -3.62316,
+      "lon": -39.5107,
+      "crime_rate": 49,
+      "crimes": {
+        "CVLI": 94,
+        "HOMICIDIO DOLOSO": 91,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 3
+      },
+      "yearly_data": {
+        "2009": 7,
+        "2010": 8,
+        "2011": 8,
+        "2012": 4,
+        "2013": 7,
+        "2014": 4,
+        "2015": 3,
+        "2016": 8,
+        "2017": 5,
+        "2018": 2,
+        "2019": 5,
+        "2020": 8,
+        "2021": 9,
+        "2022": 5,
+        "2023": 1,
+        "2024": 10
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 91,
+          "Feminino": 3
+        },
+        "raca": {
+          "Não Informada": 79,
+          "Parda": 10,
+          "Preta": 3,
+          "Branca": 2
+        },
+        "idade_media": 32.70238095238095,
+        "meio_empregado": {
+          "Arma de fogo": 51,
+          "Arma branca": 37,
+          "Outros meios": 5,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Capistrano",
+      "lat": -4.45569,
+      "lon": -38.9048,
+      "crime_rate": 48,
+      "crimes": {
+        "CVLI": 89,
+        "HOMICIDIO DOLOSO": 88,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2010": 3,
+        "2011": 5,
+        "2012": 4,
+        "2013": 1,
+        "2014": 2,
+        "2015": 6,
+        "2016": 9,
+        "2017": 7,
+        "2018": 11,
+        "2019": 5,
+        "2020": 6,
+        "2021": 9,
+        "2022": 10,
+        "2023": 7,
+        "2024": 3
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 85,
+          "Feminino": 4
+        },
+        "raca": {
+          "Não Informada": 74,
+          "Parda": 12,
+          "Branca": 3
+        },
+        "idade_media": 30.776470588235295,
+        "meio_empregado": {
+          "Arma de fogo": 69,
+          "Arma branca": 15,
+          "Outros meios": 5
+        }
+      }
+    },
+    {
+      "name": "Ocara",
+      "lat": -4.48523,
+      "lon": -38.5933,
+      "crime_rate": 48,
+      "crimes": {
+        "CVLI": 93,
+        "HOMICIDIO DOLOSO": 87,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 3,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 2,
+        "2011": 4,
+        "2012": 1,
+        "2013": 7,
+        "2014": 5,
+        "2015": 7,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 4,
+        "2020": 4,
+        "2021": 10,
+        "2022": 5,
+        "2023": 4,
+        "2024": 4
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 87,
+          "Feminino": 6
+        },
+        "raca": {
+          "Não Informada": 70,
+          "Parda": 20,
+          "Branca": 2,
+          "Amarela": 1
+        },
+        "idade_media": 30.306818181818183,
+        "meio_empregado": {
+          "Arma de fogo": 71,
+          "Arma branca": 12,
+          "Outros meios": 9,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Milagres",
+      "lat": -7.29749,
+      "lon": -38.9378,
+      "crime_rate": 47,
+      "crimes": {
+        "CVLI": 87,
+        "HOMICIDIO DOLOSO": 78,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 7,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 12,
+        "2010": 3,
+        "2011": 5,
+        "2012": 4,
+        "2013": 6,
+        "2014": 8,
+        "2015": 3,
+        "2016": 4,
+        "2017": 8,
+        "2018": 17,
+        "2019": 5,
+        "2020": 1,
+        "2021": 1,
+        "2022": 2,
+        "2023": 3,
+        "2024": 5
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 81,
+          "Feminino": 6
+        },
+        "raca": {
+          "Não Informada": 54,
+          "Parda": 25,
+          "Branca": 6,
+          "Amarela": 1,
+          "Preta": 1
+        },
+        "idade_media": 35.30555555555556,
+        "meio_empregado": {
+          "Arma de fogo": 59,
+          "Arma branca": 19,
+          "Outros meios": 7,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Nova Russas",
+      "lat": -4.70581,
+      "lon": -40.5621,
+      "crime_rate": 47,
+      "crimes": {
+        "CVLI": 86,
+        "HOMICIDIO DOLOSO": 80,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 4,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2
+      },
+      "yearly_data": {
+        "2009": 2,
+        "2010": 2,
+        "2011": 13,
+        "2012": 7,
+        "2013": 2,
+        "2014": 10,
+        "2015": 7,
+        "2016": 5,
+        "2017": 12,
+        "2018": 5,
+        "2019": 4,
+        "2020": 1,
+        "2021": 5,
+        "2022": 3,
+        "2023": 5,
+        "2024": 3
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 80,
+          "Feminino": 6
+        },
+        "raca": {
+          "Não Informada": 64,
+          "Parda": 19,
+          "Branca": 2,
+          "Preta": 1
+        },
+        "idade_media": 34.89333333333333,
+        "meio_empregado": {
+          "Arma de fogo": 38,
+          "Arma branca": 36,
+          "Outros meios": 11,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Ipu",
+      "lat": -4.31748,
+      "lon": -40.7059,
+      "crime_rate": 46,
+      "crimes": {
+        "CVLI": 84,
+        "HOMICIDIO DOLOSO": 78,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 3,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 7,
+        "2010": 2,
+        "2011": 3,
+        "2012": 5,
+        "2013": 6,
+        "2014": 8,
+        "2015": 4,
+        "2016": 6,
+        "2017": 12,
+        "2018": 12,
+        "2019": 1,
+        "2020": 3,
+        "2021": 8,
+        "2023": 1,
+        "2024": 6
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 76,
+          "Feminino": 8
+        },
+        "raca": {
+          "Não Informada": 60,
+          "Parda": 20,
+          "Branca": 3,
+          "Preta": 1
+        },
+        "idade_media": 33.09722222222222,
+        "meio_empregado": {
+          "Arma de fogo": 49,
+          "Arma branca": 21,
+          "Outros meios": 13,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Cruz",
+      "lat": -2.91813,
+      "lon": -40.176,
+      "crime_rate": 45,
+      "crimes": {
+        "CVLI": 83,
+        "HOMICIDIO DOLOSO": 78,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 3,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2010": 1,
+        "2011": 1,
+        "2012": 2,
+        "2013": 2,
+        "2014": 1,
+        "2015": 6,
+        "2016": 2,
+        "2017": 11,
+        "2018": 5,
+        "2019": 5,
+        "2020": 8,
+        "2021": 9,
+        "2022": 9,
+        "2023": 7,
+        "2024": 14
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 76,
+          "Feminino": 7
+        },
+        "raca": {
+          "Não Informada": 55,
+          "Parda": 24,
+          "Branca": 3,
+          "Preta": 1
+        },
+        "idade_media": 31.209876543209877,
+        "meio_empregado": {
+          "Arma de fogo": 58,
+          "Arma branca": 15,
+          "Outros meios": 10
+        }
+      }
+    },
+    {
+      "name": "Nova Olinda",
+      "lat": -7.08415,
+      "lon": -39.6713,
+      "crime_rate": 45,
+      "crimes": {
+        "CVLI": 83,
+        "HOMICIDIO DOLOSO": 79,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 2,
+        "2010": 4,
+        "2011": 9,
+        "2012": 7,
+        "2013": 6,
+        "2014": 4,
+        "2015": 1,
+        "2016": 2,
+        "2017": 5,
+        "2018": 4,
+        "2019": 2,
+        "2020": 6,
+        "2021": 12,
+        "2022": 4,
+        "2023": 5,
+        "2024": 10
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 77,
+          "Feminino": 6
+        },
+        "raca": {
+          "Não Informada": 67,
+          "Parda": 11,
+          "Branca": 4,
+          "Preta": 1
+        },
+        "idade_media": 33.25,
+        "meio_empregado": {
+          "Arma de fogo": 68,
+          "Arma branca": 10,
+          "Outros meios": 5
+        }
+      }
+    },
+    {
+      "name": "Pacoti",
+      "lat": -4.22492,
+      "lon": -38.922,
+      "crime_rate": 44,
+      "crimes": {
+        "CVLI": 81,
+        "HOMICIDIO DOLOSO": 77,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 3,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 5,
+        "2011": 4,
+        "2012": 1,
+        "2013": 6,
+        "2014": 6,
+        "2015": 5,
+        "2016": 8,
+        "2017": 12,
+        "2018": 13,
+        "2019": 6,
+        "2020": 3,
+        "2021": 1,
+        "2022": 2,
+        "2023": 5,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 77,
+          "Feminino": 4
+        },
+        "raca": {
+          "Não Informada": 65,
+          "Parda": 14,
+          "Preta": 2
+        },
+        "idade_media": 33.810810810810814,
+        "meio_empregado": {
+          "Arma de fogo": 58,
+          "Arma branca": 21,
+          "Outros meios": 2
+        }
+      }
+    },
+    {
+      "name": "Solonópole",
+      "lat": -5.71894,
+      "lon": -39.0107,
+      "crime_rate": 44,
+      "crimes": {
+        "CVLI": 82,
+        "HOMICIDIO DOLOSO": 80,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 2,
+        "2010": 4,
+        "2011": 6,
+        "2012": 3,
+        "2013": 4,
+        "2014": 7,
+        "2015": 4,
+        "2016": 3,
+        "2017": 5,
+        "2018": 7,
+        "2019": 5,
+        "2020": 6,
+        "2021": 4,
+        "2022": 8,
+        "2023": 10,
+        "2024": 4
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 77,
+          "Feminino": 5
+        },
+        "raca": {
+          "Não Informada": 56,
+          "Parda": 22,
+          "Branca": 3,
+          "Preta": 1
+        },
+        "idade_media": 36.473684210526315,
+        "meio_empregado": {
+          "Arma de fogo": 59,
+          "Arma branca": 12,
+          "Outros meios": 7,
+          "Meio não informado": 4
+        }
+      }
+    },
+    {
+      "name": "Tamboril",
+      "lat": -4.83136,
+      "lon": -40.3196,
+      "crime_rate": 44,
+      "crimes": {
+        "CVLI": 82,
+        "HOMICIDIO DOLOSO": 78,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 4,
+        "2010": 8,
+        "2011": 2,
+        "2012": 4,
+        "2013": 1,
+        "2014": 2,
+        "2015": 3,
+        "2016": 7,
+        "2017": 8,
+        "2018": 7,
+        "2019": 3,
+        "2020": 4,
+        "2021": 6,
+        "2022": 18,
+        "2023": 2,
+        "2024": 3
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 69,
+          "Feminino": 13
+        },
+        "raca": {
+          "Não Informada": 62,
+          "Parda": 16,
+          "Branca": 2,
+          "Indígena": 2
+        },
+        "idade_media": 34.285714285714285,
+        "meio_empregado": {
+          "Arma de fogo": 54,
+          "Arma branca": 26,
+          "Outros meios": 2
+        }
+      }
+    },
+    {
+      "name": "Assaré",
+      "lat": -6.8669,
+      "lon": -39.8689,
+      "crime_rate": 43,
+      "crimes": {
+        "CVLI": 80,
+        "HOMICIDIO DOLOSO": 79,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2009": 4,
+        "2010": 2,
+        "2011": 5,
+        "2012": 7,
+        "2013": 3,
+        "2014": 6,
+        "2015": 4,
+        "2016": 9,
+        "2017": 2,
+        "2018": 4,
+        "2019": 6,
+        "2020": 3,
+        "2021": 4,
+        "2022": 7,
+        "2023": 6,
+        "2024": 8
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 71,
+          "Feminino": 9
+        },
+        "raca": {
+          "Não Informada": 66,
+          "Parda": 9,
+          "Branca": 4,
+          "Preta": 1
+        },
+        "idade_media": 33.729729729729726,
+        "meio_empregado": {
+          "Arma de fogo": 47,
+          "Arma branca": 25,
+          "Outros meios": 8
+        }
+      }
+    },
+    {
+      "name": "Choró",
+      "lat": -4.83906,
+      "lon": -39.1344,
+      "crime_rate": 42,
+      "crimes": {
+        "CVLI": 79,
+        "HOMICIDIO DOLOSO": 75,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 4
+      },
+      "yearly_data": {
+        "2009": 4,
+        "2010": 1,
+        "2011": 2,
+        "2012": 5,
+        "2013": 3,
+        "2014": 4,
+        "2015": 10,
+        "2016": 2,
+        "2017": 3,
+        "2018": 4,
+        "2019": 5,
+        "2020": 10,
+        "2021": 9,
+        "2022": 10,
+        "2023": 5,
+        "2024": 2
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 74,
+          "Feminino": 5
+        },
+        "raca": {
+          "Não Informada": 60,
+          "Parda": 17,
+          "Branca": 1,
+          "Preta": 1
+        },
+        "idade_media": 31.753623188405797,
+        "meio_empregado": {
+          "Arma de fogo": 66,
+          "Arma branca": 11,
+          "Outros meios": 2
+        }
+      }
+    },
+    {
+      "name": "Saboeiro",
+      "lat": -6.5346,
+      "lon": -39.9017,
+      "crime_rate": 42,
+      "crimes": {
+        "CVLI": 77,
+        "HOMICIDIO DOLOSO": 75,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 2,
+        "2010": 7,
+        "2011": 6,
+        "2012": 4,
+        "2013": 6,
+        "2014": 2,
+        "2015": 4,
+        "2016": 1,
+        "2017": 5,
+        "2018": 10,
+        "2019": 5,
+        "2020": 10,
+        "2021": 2,
+        "2022": 1,
+        "2023": 5,
+        "2024": 7
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 73,
+          "Feminino": 4
+        },
+        "raca": {
+          "Não Informada": 54,
+          "Parda": 17,
+          "Branca": 4,
+          "Preta": 2
+        },
+        "idade_media": 39.821917808219176,
+        "meio_empregado": {
+          "Arma de fogo": 62,
+          "Arma branca": 10,
+          "Outros meios": 4,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Aratuba",
+      "lat": -4.41229,
+      "lon": -39.0471,
+      "crime_rate": 41,
+      "crimes": {
+        "CVLI": 76,
+        "HOMICIDIO DOLOSO": 70,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 4,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 2,
+        "2010": 3,
+        "2011": 6,
+        "2012": 5,
+        "2013": 6,
+        "2014": 3,
+        "2015": 2,
+        "2016": 3,
+        "2017": 2,
+        "2018": 5,
+        "2019": 3,
+        "2020": 6,
+        "2021": 10,
+        "2022": 8,
+        "2023": 4,
+        "2024": 8
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 66,
+          "Feminino": 10
+        },
+        "raca": {
+          "Não Informada": 56,
+          "Parda": 14,
+          "Branca": 3,
+          "Indígena": 2,
+          "Preta": 1
+        },
+        "idade_media": 34.04347826086956,
+        "meio_empregado": {
+          "Arma de fogo": 47,
+          "Arma branca": 20,
+          "Outros meios": 8,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Palmácia",
+      "lat": -4.13831,
+      "lon": -38.8446,
+      "crime_rate": 41,
+      "crimes": {
+        "CVLI": 76,
+        "HOMICIDIO DOLOSO": 76
+      },
+      "yearly_data": {
+        "2009": 4,
+        "2010": 5,
+        "2011": 3,
+        "2012": 3,
+        "2013": 3,
+        "2015": 2,
+        "2016": 8,
+        "2017": 7,
+        "2018": 20,
+        "2019": 4,
+        "2020": 5,
+        "2021": 3,
+        "2022": 5,
+        "2023": 1,
+        "2024": 3
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 71,
+          "Feminino": 5
+        },
+        "raca": {
+          "Não Informada": 64,
+          "Parda": 10,
+          "Branca": 2
+        },
+        "idade_media": 32.82089552238806,
+        "meio_empregado": {
+          "Arma de fogo": 56,
+          "Arma branca": 13,
+          "Outros meios": 6,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Araripe",
+      "lat": -7.21319,
+      "lon": -40.1359,
+      "crime_rate": 39,
+      "crimes": {
+        "CVLI": 75,
+        "HOMICIDIO DOLOSO": 71,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2010": 5,
+        "2011": 4,
+        "2012": 5,
+        "2013": 9,
+        "2014": 7,
+        "2015": 9,
+        "2016": 9,
+        "2017": 3,
+        "2018": 8,
+        "2020": 4,
+        "2021": 5,
+        "2022": 3,
+        "2024": 4
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 68,
+          "Feminino": 7
+        },
+        "raca": {
+          "Não Informada": 49,
+          "Parda": 18,
+          "Branca": 7,
+          "Preta": 1
+        },
+        "idade_media": 35.388888888888886,
+        "meio_empregado": {
+          "Arma de fogo": 49,
+          "Arma branca": 18,
+          "Outros meios": 7,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Icapuí",
+      "lat": -4.71206,
+      "lon": -37.3531,
+      "crime_rate": 39,
+      "crimes": {
+        "CVLI": 75,
+        "HOMICIDIO DOLOSO": 71,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 4
+      },
+      "yearly_data": {
+        "2010": 3,
+        "2011": 3,
+        "2012": 6,
+        "2013": 1,
+        "2014": 2,
+        "2015": 2,
+        "2016": 4,
+        "2017": 8,
+        "2018": 4,
+        "2019": 4,
+        "2020": 9,
+        "2021": 10,
+        "2022": 8,
+        "2023": 6,
+        "2024": 5
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 69,
+          "Feminino": 6
+        },
+        "raca": {
+          "Não Informada": 48,
+          "Parda": 19,
+          "Branca": 7,
+          "Preta": 1
+        },
+        "idade_media": 31.08450704225352,
+        "meio_empregado": {
+          "Arma de fogo": 62,
+          "Arma branca": 8,
+          "Outros meios": 4,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Lavras da Mangabeira",
+      "lat": -6.7448,
+      "lon": -38.9706,
+      "crime_rate": 39,
+      "crimes": {
+        "CVLI": 74,
+        "HOMICIDIO DOLOSO": 71,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 4,
+        "2011": 4,
+        "2012": 3,
+        "2013": 4,
+        "2014": 7,
+        "2015": 3,
+        "2016": 4,
+        "2017": 12,
+        "2018": 8,
+        "2019": 1,
+        "2020": 16,
+        "2021": 1,
+        "2022": 3,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 66,
+          "Feminino": 8
+        },
+        "raca": {
+          "Não Informada": 51,
+          "Parda": 17,
+          "Branca": 5,
+          "Preta": 1
+        },
+        "idade_media": 36.07462686567164,
+        "meio_empregado": {
+          "Arma de fogo": 50,
+          "Arma branca": 14,
+          "Outros meios": 8,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Mulungu",
+      "lat": -4.30294,
+      "lon": -38.9951,
+      "crime_rate": 39,
+      "crimes": {
+        "CVLI": 75,
+        "HOMICIDIO DOLOSO": 74,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2011": 1,
+        "2012": 2,
+        "2013": 2,
+        "2014": 11,
+        "2015": 7,
+        "2016": 3,
+        "2017": 10,
+        "2018": 10,
+        "2019": 1,
+        "2020": 3,
+        "2021": 2,
+        "2022": 16,
+        "2023": 4
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 70,
+          "Feminino": 5
+        },
+        "raca": {
+          "Não Informada": 55,
+          "Parda": 17,
+          "Branca": 3
+        },
+        "idade_media": 30.246376811594203,
+        "meio_empregado": {
+          "Arma de fogo": 60,
+          "Arma branca": 13,
+          "Outros meios": 2
+        }
+      }
+    },
+    {
+      "name": "Ipueiras",
+      "lat": -4.53802,
+      "lon": -40.7118,
+      "crime_rate": 38,
+      "crimes": {
+        "CVLI": 73,
+        "HOMICIDIO DOLOSO": 69,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "FEMINICÍDIO": 2
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2010": 6,
+        "2011": 7,
+        "2012": 5,
+        "2013": 5,
+        "2014": 6,
+        "2015": 2,
+        "2016": 5,
+        "2017": 8,
+        "2018": 9,
+        "2019": 6,
+        "2020": 4,
+        "2021": 4,
+        "2022": 1,
+        "2023": 1,
+        "2024": 3
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 62,
+          "Feminino": 11
+        },
+        "raca": {
+          "Não Informada": 63,
+          "Parda": 9,
+          "Branca": 1
+        },
+        "idade_media": 34.71641791044776,
+        "meio_empregado": {
+          "Outros meios": 25,
+          "Arma de fogo": 24,
+          "Arma branca": 23,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Ibaretama",
+      "lat": -4.80376,
+      "lon": -38.7501,
+      "crime_rate": 37,
+      "crimes": {
+        "CVLI": 71,
+        "HOMICIDIO DOLOSO": 67,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 3,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 5,
+        "2010": 3,
+        "2011": 5,
+        "2012": 4,
+        "2013": 2,
+        "2014": 1,
+        "2015": 3,
+        "2016": 1,
+        "2017": 2,
+        "2018": 2,
+        "2020": 14,
+        "2021": 12,
+        "2022": 3,
+        "2023": 5,
+        "2024": 9
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 66,
+          "Feminino": 5
+        },
+        "raca": {
+          "Não Informada": 60,
+          "Parda": 10,
+          "Branca": 1
+        },
+        "idade_media": 33.24590163934426,
+        "meio_empregado": {
+          "Arma de fogo": 54,
+          "Arma branca": 12,
+          "Outros meios": 5
+        }
+      }
+    },
+    {
+      "name": "Jardim",
+      "lat": -7.57599,
+      "lon": -39.2826,
+      "crime_rate": 37,
+      "crimes": {
+        "CVLI": 71,
+        "HOMICIDIO DOLOSO": 70,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2009": 5,
+        "2010": 7,
+        "2011": 1,
+        "2012": 5,
+        "2013": 4,
+        "2014": 6,
+        "2015": 6,
+        "2016": 9,
+        "2017": 7,
+        "2018": 6,
+        "2019": 2,
+        "2020": 8,
+        "2021": 3,
+        "2022": 2
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 68,
+          "Feminino": 3
+        },
+        "raca": {
+          "Não Informada": 58,
+          "Parda": 9,
+          "Preta": 3,
+          "Amarela": 1
+        },
+        "idade_media": 32.483870967741936,
+        "meio_empregado": {
+          "Arma de fogo": 54,
+          "Arma branca": 9,
+          "Outros meios": 6,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Itatira",
+      "lat": -4.52608,
+      "lon": -39.6202,
+      "crime_rate": 35,
+      "crimes": {
+        "CVLI": 69,
+        "HOMICIDIO DOLOSO": 66,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 1,
+        "2011": 4,
+        "2012": 4,
+        "2014": 3,
+        "2015": 2,
+        "2016": 2,
+        "2017": 2,
+        "2018": 4,
+        "2019": 4,
+        "2020": 3,
+        "2021": 15,
+        "2022": 2,
+        "2023": 14,
+        "2024": 6
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 64,
+          "Feminino": 5
+        },
+        "raca": {
+          "Não Informada": 50,
+          "Parda": 18,
+          "Branca": 1
+        },
+        "idade_media": 33.59701492537314,
+        "meio_empregado": {
+          "Arma de fogo": 47,
+          "Arma branca": 14,
+          "Outros meios": 8
+        }
+      }
+    },
+    {
+      "name": "Madalena",
+      "lat": -4.84601,
+      "lon": -39.5725,
+      "crime_rate": 35,
+      "crimes": {
+        "CVLI": 69,
+        "HOMICIDIO DOLOSO": 68,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2011": 4,
+        "2012": 2,
+        "2013": 1,
+        "2014": 2,
+        "2015": 1,
+        "2016": 6,
+        "2017": 11,
+        "2018": 7,
+        "2019": 3,
+        "2020": 5,
+        "2021": 4,
+        "2022": 7,
+        "2023": 9,
+        "2024": 4
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 67,
+          "Feminino": 2
+        },
+        "raca": {
+          "Não Informada": 54,
+          "Parda": 14,
+          "Branca": 1
+        },
+        "idade_media": 32.12698412698413,
+        "meio_empregado": {
+          "Arma de fogo": 45,
+          "Arma branca": 19,
+          "Outros meios": 5
+        }
+      }
+    },
+    {
+      "name": "Tejuçuoca",
+      "lat": -3.98831,
+      "lon": -39.5799,
+      "crime_rate": 35,
+      "crimes": {
+        "CVLI": 69,
+        "HOMICIDIO DOLOSO": 68,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2009": 5,
+        "2010": 3,
+        "2011": 3,
+        "2013": 3,
+        "2014": 4,
+        "2016": 5,
+        "2017": 4,
+        "2018": 4,
+        "2020": 3,
+        "2021": 6,
+        "2022": 9,
+        "2023": 4,
+        "2024": 16
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 65,
+          "Feminino": 4
+        },
+        "raca": {
+          "Não Informada": 49,
+          "Parda": 16,
+          "Branca": 4
+        },
+        "idade_media": 32.92063492063492,
+        "meio_empregado": {
+          "Arma de fogo": 46,
+          "Arma branca": 16,
+          "Outros meios": 5,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Bela Cruz",
+      "lat": -3.04996,
+      "lon": -40.1671,
+      "crime_rate": 34,
+      "crimes": {
+        "CVLI": 67,
+        "HOMICIDIO DOLOSO": 61,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 5,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 2,
+        "2010": 1,
+        "2011": 2,
+        "2012": 2,
+        "2014": 7,
+        "2015": 3,
+        "2016": 7,
+        "2017": 13,
+        "2018": 7,
+        "2019": 4,
+        "2020": 1,
+        "2021": 5,
+        "2022": 5,
+        "2023": 3,
+        "2024": 5
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 64,
+          "Feminino": 3
+        },
+        "raca": {
+          "Não Informada": 43,
+          "Parda": 15,
+          "Branca": 6,
+          "Preta": 2,
+          "Amarela": 1
+        },
+        "idade_media": 32.698412698412696,
+        "meio_empregado": {
+          "Arma de fogo": 49,
+          "Arma branca": 10,
+          "Outros meios": 6,
+          "Meio não informado": 2
+        }
+      }
+    },
+    {
+      "name": "Tururu",
+      "lat": -3.58413,
+      "lon": -39.4297,
+      "crime_rate": 34,
+      "crimes": {
+        "CVLI": 63,
+        "HOMICIDIO DOLOSO": 61,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 2,
+        "2010": 2,
+        "2011": 6,
+        "2012": 4,
+        "2013": 10,
+        "2014": 1,
+        "2015": 1,
+        "2016": 1,
+        "2017": 4,
+        "2018": 6,
+        "2019": 3,
+        "2020": 3,
+        "2021": 1,
+        "2022": 8,
+        "2023": 5,
+        "2024": 6
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 58,
+          "Feminino": 5
+        },
+        "raca": {
+          "Não Informada": 47,
+          "Parda": 14,
+          "Branca": 2
+        },
+        "idade_media": 31.724137931034484,
+        "meio_empregado": {
+          "Arma de fogo": 39,
+          "Arma branca": 20,
+          "Outros meios": 4
+        }
+      }
+    },
+    {
+      "name": "Várzea Alegre",
+      "lat": -6.78264,
+      "lon": -39.2942,
+      "crime_rate": 34,
+      "crimes": {
+        "CVLI": 67,
+        "HOMICIDIO DOLOSO": 64,
+        "FEMINICÍDIO": 2,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 2,
+        "2011": 5,
+        "2013": 2,
+        "2014": 4,
+        "2015": 4,
+        "2016": 8,
+        "2017": 1,
+        "2018": 10,
+        "2019": 2,
+        "2020": 9,
+        "2021": 5,
+        "2022": 3,
+        "2023": 3,
+        "2024": 6
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 61,
+          "Feminino": 6
+        },
+        "raca": {
+          "Não Informada": 51,
+          "Parda": 13,
+          "Branca": 2,
+          "Preta": 1
+        },
+        "idade_media": 30.650793650793652,
+        "meio_empregado": {
+          "Arma de fogo": 41,
+          "Arma branca": 18,
+          "Outros meios": 7,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Cariré",
+      "lat": -3.94858,
+      "lon": -40.476,
+      "crime_rate": 33,
+      "crimes": {
+        "CVLI": 61,
+        "HOMICIDIO DOLOSO": 58,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2011": 1,
+        "2012": 3,
+        "2013": 3,
+        "2014": 1,
+        "2015": 2,
+        "2016": 5,
+        "2017": 3,
+        "2018": 8,
+        "2019": 2,
+        "2020": 3,
+        "2021": 7,
+        "2022": 4,
+        "2023": 6,
+        "2024": 13
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 56,
+          "Feminino": 5
+        },
+        "raca": {
+          "Não Informada": 46,
+          "Parda": 14,
+          "Branca": 1
+        },
+        "idade_media": 33.733333333333334,
+        "meio_empregado": {
+          "Arma de fogo": 45,
+          "Arma branca": 10,
+          "Outros meios": 6
+        }
+      }
+    },
+    {
+      "name": "Frecheirinha",
+      "lat": -3.75557,
+      "lon": -40.818,
+      "crime_rate": 33,
+      "crimes": {
+        "CVLI": 62,
+        "HOMICIDIO DOLOSO": 59,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2010": 1,
+        "2012": 1,
+        "2013": 1,
+        "2014": 1,
+        "2015": 4,
+        "2016": 2,
+        "2017": 3,
+        "2018": 5,
+        "2019": 1,
+        "2020": 14,
+        "2021": 10,
+        "2022": 10,
+        "2023": 5,
+        "2024": 4
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 57,
+          "Feminino": 5
+        },
+        "raca": {
+          "Não Informada": 38,
+          "Parda": 23,
+          "Branca": 1
+        },
+        "idade_media": 35.45762711864407,
+        "meio_empregado": {
+          "Arma de fogo": 45,
+          "Arma branca": 11,
+          "Outros meios": 6
+        }
+      }
+    },
+    {
+      "name": "Farias Brito",
+      "lat": -6.92146,
+      "lon": -39.5651,
+      "crime_rate": 32,
+      "crimes": {
+        "CVLI": 59,
+        "HOMICIDIO DOLOSO": 57,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 4,
+        "2010": 1,
+        "2011": 5,
+        "2012": 6,
+        "2013": 4,
+        "2014": 3,
+        "2015": 5,
+        "2016": 6,
+        "2017": 8,
+        "2019": 2,
+        "2020": 3,
+        "2021": 5,
+        "2022": 3,
+        "2023": 3,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 52,
+          "Feminino": 7
+        },
+        "raca": {
+          "Não Informada": 52,
+          "Parda": 3,
+          "Preta": 2,
+          "Branca": 2
+        },
+        "idade_media": 32.52,
+        "meio_empregado": {
+          "Arma de fogo": 38,
+          "Arma branca": 18,
+          "Outros meios": 3
+        }
+      }
+    },
+    {
+      "name": "Morrinhos",
+      "lat": -3.23426,
+      "lon": -40.1233,
+      "crime_rate": 32,
+      "crimes": {
+        "CVLI": 59,
+        "HOMICIDIO DOLOSO": 58,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 4,
+        "2010": 1,
+        "2011": 2,
+        "2012": 3,
+        "2013": 4,
+        "2014": 8,
+        "2015": 2,
+        "2016": 6,
+        "2017": 3,
+        "2018": 8,
+        "2020": 5,
+        "2021": 1,
+        "2022": 1,
+        "2023": 6,
+        "2024": 5
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 52,
+          "Feminino": 7
+        },
+        "raca": {
+          "Não Informada": 39,
+          "Parda": 18,
+          "Branca": 1,
+          "Preta": 1
+        },
+        "idade_media": 31.23076923076923,
+        "meio_empregado": {
+          "Arma de fogo": 44,
+          "Arma branca": 9,
+          "Outros meios": 6
+        }
+      }
+    },
+    {
+      "name": "Cariús",
+      "lat": -6.52428,
+      "lon": -39.4916,
+      "crime_rate": 30,
+      "crimes": {
+        "CVLI": 57,
+        "HOMICIDIO DOLOSO": 55,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 2,
+        "2011": 2,
+        "2012": 2,
+        "2013": 1,
+        "2014": 3,
+        "2015": 1,
+        "2016": 4,
+        "2017": 9,
+        "2018": 6,
+        "2019": 3,
+        "2020": 6,
+        "2021": 5,
+        "2022": 4,
+        "2023": 2,
+        "2024": 4
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 52,
+          "Feminino": 5
+        },
+        "raca": {
+          "Não Informada": 43,
+          "Parda": 10,
+          "Branca": 2,
+          "Preta": 2
+        },
+        "idade_media": 32.23529411764706,
+        "meio_empregado": {
+          "Arma de fogo": 43,
+          "Arma branca": 14
+        }
+      }
+    },
+    {
+      "name": "Fortim",
+      "lat": -4.45126,
+      "lon": -37.7981,
+      "crime_rate": 30,
+      "crimes": {
+        "CVLI": 57,
+        "HOMICIDIO DOLOSO": 56,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2011": 1,
+        "2012": 4,
+        "2013": 3,
+        "2014": 3,
+        "2015": 4,
+        "2016": 2,
+        "2017": 10,
+        "2018": 10,
+        "2019": 3,
+        "2020": 2,
+        "2021": 2,
+        "2022": 3,
+        "2023": 2,
+        "2024": 5
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 50,
+          "Feminino": 7
+        },
+        "raca": {
+          "Não Informada": 36,
+          "Parda": 14,
+          "Branca": 4,
+          "Preta": 2,
+          "Indígena": 1
+        },
+        "idade_media": 32.42,
+        "meio_empregado": {
+          "Arma de fogo": 40,
+          "Arma branca": 8,
+          "Outros meios": 8,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Paramoti",
+      "lat": -4.08815,
+      "lon": -39.2417,
+      "crime_rate": 30,
+      "crimes": {
+        "CVLI": 57,
+        "HOMICIDIO DOLOSO": 55,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2
+      },
+      "yearly_data": {
+        "2009": 4,
+        "2010": 5,
+        "2012": 1,
+        "2013": 1,
+        "2014": 5,
+        "2015": 5,
+        "2016": 1,
+        "2018": 3,
+        "2019": 3,
+        "2020": 10,
+        "2021": 1,
+        "2022": 5,
+        "2023": 9,
+        "2024": 4
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 50,
+          "Feminino": 7
+        },
+        "raca": {
+          "Não Informada": 47,
+          "Parda": 9,
+          "Preta": 1
+        },
+        "idade_media": 35.75471698113208,
+        "meio_empregado": {
+          "Arma de fogo": 43,
+          "Arma branca": 12,
+          "Outros meios": 2
+        }
+      }
+    },
+    {
+      "name": "Miraíma",
+      "lat": -3.56867,
+      "lon": -39.9663,
+      "crime_rate": 29,
+      "crimes": {
+        "CVLI": 55,
+        "HOMICIDIO DOLOSO": 55
+      },
+      "yearly_data": {
+        "2010": 4,
+        "2011": 3,
+        "2012": 4,
+        "2013": 1,
+        "2014": 1,
+        "2016": 3,
+        "2017": 3,
+        "2018": 3,
+        "2019": 1,
+        "2020": 1,
+        "2022": 3,
+        "2023": 11,
+        "2024": 17
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 50,
+          "Feminino": 5
+        },
+        "raca": {
+          "Não Informada": 42,
+          "Parda": 12,
+          "Branca": 1
+        },
+        "idade_media": 30.40740740740741,
+        "meio_empregado": {
+          "Arma de fogo": 42,
+          "Arma branca": 12,
+          "Outros meios": 1
+        }
+      }
+    },
+    {
+      "name": "Salitre",
+      "lat": -7.28398,
+      "lon": -40.45,
+      "crime_rate": 29,
+      "crimes": {
+        "CVLI": 55,
+        "HOMICIDIO DOLOSO": 53,
+        "FEMINICÍDIO": 2
+      },
+      "yearly_data": {
+        "2010": 3,
+        "2011": 1,
+        "2012": 1,
+        "2013": 5,
+        "2014": 3,
+        "2015": 8,
+        "2016": 3,
+        "2017": 5,
+        "2018": 5,
+        "2019": 3,
+        "2020": 2,
+        "2021": 6,
+        "2022": 3,
+        "2023": 4,
+        "2024": 3
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 53,
+          "Feminino": 2
+        },
+        "raca": {
+          "Não Informada": 35,
+          "Parda": 10,
+          "Branca": 6,
+          "Preta": 4
+        },
+        "idade_media": 32.490196078431374,
+        "meio_empregado": {
+          "Arma de fogo": 39,
+          "Arma branca": 11,
+          "Outros meios": 5
+        }
+      }
+    },
+    {
+      "name": "Milhã",
+      "lat": -5.67252,
+      "lon": -39.1875,
+      "crime_rate": 28,
+      "crimes": {
+        "CVLI": 53,
+        "HOMICIDIO DOLOSO": 53
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2010": 3,
+        "2011": 1,
+        "2012": 2,
+        "2013": 4,
+        "2014": 2,
+        "2015": 4,
+        "2016": 4,
+        "2017": 3,
+        "2018": 3,
+        "2019": 8,
+        "2020": 4,
+        "2021": 5,
+        "2022": 4,
+        "2023": 3,
+        "2024": 2
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 52,
+          "Feminino": 1
+        },
+        "raca": {
+          "Não Informada": 45,
+          "Parda": 5,
+          "Branca": 2,
+          "Indígena": 1
+        },
+        "idade_media": 36.745098039215684,
+        "meio_empregado": {
+          "Arma de fogo": 42,
+          "Arma branca": 6,
+          "Outros meios": 5
+        }
+      }
+    },
+    {
+      "name": "Quiterianópolis",
+      "lat": -5.8425,
+      "lon": -40.7002,
+      "crime_rate": 28,
+      "crimes": {
+        "CVLI": 54,
+        "HOMICIDIO DOLOSO": 53,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2010": 6,
+        "2011": 1,
+        "2013": 1,
+        "2014": 1,
+        "2015": 6,
+        "2016": 3,
+        "2017": 5,
+        "2018": 11,
+        "2019": 4,
+        "2020": 8,
+        "2021": 3,
+        "2022": 1,
+        "2023": 1,
+        "2024": 2
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 42,
+          "Feminino": 11,
+          "Não Informado": 1
+        },
+        "raca": {
+          "Não Informada": 38,
+          "Parda": 11,
+          "Branca": 5
+        },
+        "idade_media": 35.06122448979592,
+        "meio_empregado": {
+          "Arma de fogo": 43,
+          "Arma branca": 7,
+          "Outros meios": 3,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Barro",
+      "lat": -7.17188,
+      "lon": -38.7741,
+      "crime_rate": 27,
+      "crimes": {
+        "CVLI": 49,
+        "HOMICIDIO DOLOSO": 45,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "FEMINICÍDIO": 2
+      },
+      "yearly_data": {
+        "2009": 4,
+        "2010": 5,
+        "2011": 6,
+        "2012": 1,
+        "2013": 4,
+        "2014": 4,
+        "2015": 6,
+        "2016": 2,
+        "2017": 3,
+        "2018": 4,
+        "2019": 1,
+        "2020": 1,
+        "2021": 1,
+        "2022": 3,
+        "2023": 1,
+        "2024": 3
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 44,
+          "Feminino": 5
+        },
+        "raca": {
+          "Não Informada": 35,
+          "Parda": 10,
+          "Branca": 3,
+          "Preta": 1
+        },
+        "idade_media": 39.116279069767444,
+        "meio_empregado": {
+          "Arma de fogo": 31,
+          "Arma branca": 11,
+          "Outros meios": 6,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Groaíras",
+      "lat": -3.91787,
+      "lon": -40.3852,
+      "crime_rate": 27,
+      "crimes": {
+        "CVLI": 51,
+        "HOMICIDIO DOLOSO": 49,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2010": 1,
+        "2012": 3,
+        "2013": 1,
+        "2014": 2,
+        "2015": 2,
+        "2018": 3,
+        "2019": 2,
+        "2020": 4,
+        "2021": 5,
+        "2022": 7,
+        "2023": 5,
+        "2024": 16
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 46,
+          "Feminino": 5
+        },
+        "raca": {
+          "Não Informada": 33,
+          "Parda": 12,
+          "Branca": 3,
+          "Preta": 3
+        },
+        "idade_media": 31.0,
+        "meio_empregado": {
+          "Arma de fogo": 43,
+          "Arma branca": 5,
+          "Outros meios": 3
+        }
+      }
+    },
+    {
+      "name": "Aurora",
+      "lat": -6.93349,
+      "lon": -38.9742,
+      "crime_rate": 26,
+      "crimes": {
+        "CVLI": 48,
+        "HOMICIDIO DOLOSO": 47,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 4,
+        "2011": 3,
+        "2012": 5,
+        "2013": 3,
+        "2014": 3,
+        "2015": 2,
+        "2016": 3,
+        "2017": 5,
+        "2018": 5,
+        "2019": 2,
+        "2020": 1,
+        "2021": 4,
+        "2022": 1,
+        "2023": 3,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 43,
+          "Feminino": 5
+        },
+        "raca": {
+          "Não Informada": 36,
+          "Parda": 6,
+          "Preta": 4,
+          "Branca": 2
+        },
+        "idade_media": 37.06976744186046,
+        "meio_empregado": {
+          "Arma de fogo": 31,
+          "Arma branca": 13,
+          "Outros meios": 4
+        }
+      }
+    },
+    {
+      "name": "Iracema",
+      "lat": -5.8124,
+      "lon": -38.2919,
+      "crime_rate": 26,
+      "crimes": {
+        "CVLI": 48,
+        "HOMICIDIO DOLOSO": 48
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 2,
+        "2011": 1,
+        "2012": 5,
+        "2013": 3,
+        "2014": 3,
+        "2015": 6,
+        "2016": 1,
+        "2017": 1,
+        "2018": 1,
+        "2020": 4,
+        "2021": 2,
+        "2022": 5,
+        "2023": 4,
+        "2024": 7
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 40,
+          "Feminino": 8
+        },
+        "raca": {
+          "Não Informada": 41,
+          "Parda": 4,
+          "Branca": 3
+        },
+        "idade_media": 34.53333333333333,
+        "meio_empregado": {
+          "Arma de fogo": 39,
+          "Arma branca": 7,
+          "Outros meios": 2
+        }
+      }
+    },
+    {
+      "name": "Ibiapina",
+      "lat": -3.92403,
+      "lon": -40.8911,
+      "crime_rate": 25,
+      "crimes": {
+        "CVLI": 46,
+        "HOMICIDIO DOLOSO": 40,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 3,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 2,
+        "2011": 1,
+        "2012": 4,
+        "2013": 4,
+        "2014": 3,
+        "2015": 5,
+        "2016": 2,
+        "2018": 5,
+        "2019": 2,
+        "2020": 4,
+        "2021": 4,
+        "2022": 4,
+        "2023": 2,
+        "2024": 4
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 41,
+          "Feminino": 5
+        },
+        "raca": {
+          "Não Informada": 26,
+          "Parda": 18,
+          "Branca": 2
+        },
+        "idade_media": 34.25581395348837,
+        "meio_empregado": {
+          "Arma de fogo": 28,
+          "Arma branca": 11,
+          "Outros meios": 7
+        }
+      }
+    },
+    {
+      "name": "Reriutaba",
+      "lat": -4.14191,
+      "lon": -40.5759,
+      "crime_rate": 25,
+      "crimes": {
+        "CVLI": 46,
+        "HOMICIDIO DOLOSO": 45,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2010": 2,
+        "2011": 1,
+        "2013": 4,
+        "2014": 3,
+        "2015": 2,
+        "2016": 3,
+        "2017": 3,
+        "2018": 6,
+        "2019": 3,
+        "2020": 4,
+        "2021": 5,
+        "2022": 3,
+        "2023": 2,
+        "2024": 5
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 40,
+          "Feminino": 6
+        },
+        "raca": {
+          "Não Informada": 33,
+          "Parda": 11,
+          "Branca": 1,
+          "Preta": 1
+        },
+        "idade_media": 32.29545454545455,
+        "meio_empregado": {
+          "Arma de fogo": 31,
+          "Arma branca": 9,
+          "Outros meios": 5,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Santana do Cariri",
+      "lat": -7.17613,
+      "lon": -39.7302,
+      "crime_rate": 24,
+      "crimes": {
+        "CVLI": 45,
+        "HOMICIDIO DOLOSO": 42,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 2,
+        "2010": 5,
+        "2011": 2,
+        "2012": 4,
+        "2013": 7,
+        "2014": 8,
+        "2015": 4,
+        "2016": 1,
+        "2017": 3,
+        "2018": 2,
+        "2019": 3,
+        "2020": 1,
+        "2021": 2,
+        "2023": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 39,
+          "Feminino": 6
+        },
+        "raca": {
+          "Não Informada": 40,
+          "Parda": 4,
+          "Preta": 1
+        },
+        "idade_media": 36.30232558139535,
+        "meio_empregado": {
+          "Arma de fogo": 24,
+          "Arma branca": 17,
+          "Outros meios": 4
+        }
+      }
+    },
+    {
+      "name": "Aiuaba",
+      "lat": -6.57122,
+      "lon": -40.1178,
+      "crime_rate": 23,
+      "crimes": {
+        "CVLI": 42,
+        "HOMICIDIO DOLOSO": 40,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2010": 5,
+        "2011": 5,
+        "2012": 2,
+        "2014": 2,
+        "2015": 1,
+        "2016": 8,
+        "2017": 5,
+        "2018": 5,
+        "2019": 1,
+        "2020": 2,
+        "2021": 1,
+        "2022": 1,
+        "2023": 3,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 40,
+          "Feminino": 2
+        },
+        "raca": {
+          "Não Informada": 33,
+          "Parda": 6,
+          "Branca": 2,
+          "Preta": 1
+        },
+        "idade_media": 40.63414634146341,
+        "meio_empregado": {
+          "Arma de fogo": 28,
+          "Arma branca": 13,
+          "Outros meios": 1
+        }
+      }
+    },
+    {
+      "name": "Quixelô",
+      "lat": -6.24637,
+      "lon": -39.2011,
+      "crime_rate": 23,
+      "crimes": {
+        "CVLI": 42,
+        "HOMICIDIO DOLOSO": 42
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 4,
+        "2011": 6,
+        "2012": 3,
+        "2013": 2,
+        "2014": 3,
+        "2015": 4,
+        "2016": 2,
+        "2017": 4,
+        "2019": 1,
+        "2021": 5,
+        "2022": 2,
+        "2023": 2,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 40,
+          "Feminino": 2
+        },
+        "raca": {
+          "Não Informada": 35,
+          "Parda": 4,
+          "Branca": 3
+        },
+        "idade_media": 39.3421052631579,
+        "meio_empregado": {
+          "Arma de fogo": 25,
+          "Arma branca": 12,
+          "Outros meios": 5
+        }
+      }
+    },
+    {
+      "name": "Catarina",
+      "lat": -6.12291,
+      "lon": -39.8736,
+      "crime_rate": 22,
+      "crimes": {
+        "CVLI": 41,
+        "HOMICIDIO DOLOSO": 38,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2009": 2,
+        "2010": 2,
+        "2011": 1,
+        "2012": 6,
+        "2013": 3,
+        "2014": 1,
+        "2015": 4,
+        "2016": 5,
+        "2017": 6,
+        "2018": 2,
+        "2019": 1,
+        "2020": 2,
+        "2022": 3,
+        "2023": 1,
+        "2024": 2
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 39,
+          "Feminino": 2
+        },
+        "raca": {
+          "Não Informada": 30,
+          "Parda": 10,
+          "Branca": 1
+        },
+        "idade_media": 38.078947368421055,
+        "meio_empregado": {
+          "Arma de fogo": 27,
+          "Arma branca": 8,
+          "Outros meios": 5,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "General Sampaio",
+      "lat": -4.04351,
+      "lon": -39.454,
+      "crime_rate": 22,
+      "crimes": {
+        "CVLI": 40,
+        "HOMICIDIO DOLOSO": 40
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2011": 2,
+        "2012": 2,
+        "2013": 1,
+        "2014": 2,
+        "2015": 3,
+        "2016": 1,
+        "2017": 3,
+        "2018": 4,
+        "2019": 3,
+        "2020": 3,
+        "2021": 1,
+        "2022": 4,
+        "2023": 3,
+        "2024": 7
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 37,
+          "Feminino": 3
+        },
+        "raca": {
+          "Não Informada": 28,
+          "Parda": 11,
+          "Preta": 1
+        },
+        "idade_media": 33.8,
+        "meio_empregado": {
+          "Arma de fogo": 32,
+          "Arma branca": 5,
+          "Outros meios": 2,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Catunda",
+      "lat": -4.64336,
+      "lon": -40.2,
+      "crime_rate": 21,
+      "crimes": {
+        "CVLI": 39,
+        "HOMICIDIO DOLOSO": 38,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 3,
+        "2013": 1,
+        "2015": 1,
+        "2016": 1,
+        "2017": 6,
+        "2018": 14,
+        "2020": 1,
+        "2021": 4,
+        "2022": 2,
+        "2023": 1,
+        "2024": 2
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 35,
+          "Feminino": 4
+        },
+        "raca": {
+          "Não Informada": 27,
+          "Parda": 11,
+          "Branca": 1
+        },
+        "idade_media": 35.0,
+        "meio_empregado": {
+          "Arma de fogo": 24,
+          "Arma branca": 9,
+          "Outros meios": 6
+        }
+      }
+    },
+    {
+      "name": "Apuiarés",
+      "lat": -3.94506,
+      "lon": -39.4359,
+      "crime_rate": 20,
+      "crimes": {
+        "CVLI": 38,
+        "HOMICIDIO DOLOSO": 37,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2010": 3,
+        "2012": 2,
+        "2013": 1,
+        "2014": 1,
+        "2016": 1,
+        "2017": 3,
+        "2018": 4,
+        "2019": 1,
+        "2020": 4,
+        "2021": 5,
+        "2022": 4,
+        "2023": 7,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 31,
+          "Feminino": 7
+        },
+        "raca": {
+          "Não Informada": 32,
+          "Parda": 4,
+          "Branca": 1,
+          "Preta": 1
+        },
+        "idade_media": 34.03030303030303,
+        "meio_empregado": {
+          "Arma de fogo": 26,
+          "Arma branca": 8,
+          "Outros meios": 4
+        }
+      }
+    },
+    {
+      "name": "Hidrolândia",
+      "lat": -4.40958,
+      "lon": -40.4056,
+      "crime_rate": 20,
+      "crimes": {
+        "CVLI": 37,
+        "HOMICIDIO DOLOSO": 36,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2010": 2,
+        "2011": 2,
+        "2012": 1,
+        "2013": 1,
+        "2014": 3,
+        "2015": 4,
+        "2016": 1,
+        "2017": 6,
+        "2018": 5,
+        "2019": 1,
+        "2020": 9,
+        "2022": 1,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 36,
+          "Feminino": 1
+        },
+        "raca": {
+          "Não Informada": 27,
+          "Parda": 7,
+          "Indígena": 1,
+          "Preta": 1,
+          "Branca": 1
+        },
+        "idade_media": 32.91891891891892,
+        "meio_empregado": {
+          "Arma de fogo": 26,
+          "Arma branca": 7,
+          "Outros meios": 4
+        }
+      }
+    },
+    {
+      "name": "Poranga",
+      "lat": -4.74672,
+      "lon": -40.9205,
+      "crime_rate": 20,
+      "crimes": {
+        "CVLI": 38,
+        "HOMICIDIO DOLOSO": 35,
+        "FEMINICÍDIO": 2,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 4,
+        "2012": 3,
+        "2013": 2,
+        "2015": 2,
+        "2016": 3,
+        "2017": 1,
+        "2018": 2,
+        "2019": 1,
+        "2021": 7,
+        "2022": 6,
+        "2023": 5,
+        "2024": 2
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 34,
+          "Feminino": 4
+        },
+        "raca": {
+          "Não Informada": 34,
+          "Parda": 4
+        },
+        "idade_media": 29.9375,
+        "meio_empregado": {
+          "Arma de fogo": 22,
+          "Arma branca": 9,
+          "Outros meios": 7
+        }
+      }
+    },
+    {
+      "name": "Carnaubal",
+      "lat": -4.15985,
+      "lon": -40.9413,
+      "crime_rate": 17,
+      "crimes": {
+        "CVLI": 36,
+        "HOMICIDIO DOLOSO": 29,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 3,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 3,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2011": 1,
+        "2012": 3,
+        "2013": 1,
+        "2014": 4,
+        "2015": 4,
+        "2016": 2,
+        "2017": 1,
+        "2018": 1,
+        "2019": 2,
+        "2020": 1,
+        "2021": 3,
+        "2022": 3,
+        "2023": 3,
+        "2024": 6
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 31,
+          "Feminino": 5
+        },
+        "raca": {
+          "Não Informada": 19,
+          "Parda": 14,
+          "Branca": 2,
+          "Preta": 1
+        },
+        "idade_media": 30.727272727272727,
+        "meio_empregado": {
+          "Arma de fogo": 19,
+          "Arma branca": 9,
+          "Outros meios": 8
+        }
+      }
+    },
+    {
+      "name": "Chaval",
+      "lat": -3.03571,
+      "lon": -41.2435,
+      "crime_rate": 17,
+      "crimes": {
+        "CVLI": 36,
+        "HOMICIDIO DOLOSO": 35,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2010": 2,
+        "2012": 1,
+        "2013": 1,
+        "2014": 3,
+        "2015": 1,
+        "2016": 3,
+        "2017": 1,
+        "2018": 5,
+        "2020": 1,
+        "2022": 10,
+        "2023": 4,
+        "2024": 4
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 34,
+          "Feminino": 2
+        },
+        "raca": {
+          "Não Informada": 16,
+          "Parda": 16,
+          "Branca": 3,
+          "Preta": 1
+        },
+        "idade_media": 31.916666666666668,
+        "meio_empregado": {
+          "Arma de fogo": 27,
+          "Arma branca": 8,
+          "Outros meios": 1
+        }
+      }
+    },
+    {
+      "name": "Guaramiranga",
+      "lat": -4.26248,
+      "lon": -38.932,
+      "crime_rate": 17,
+      "crimes": {
+        "CVLI": 34,
+        "HOMICIDIO DOLOSO": 31,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 2,
+        "2012": 1,
+        "2013": 1,
+        "2014": 1,
+        "2015": 3,
+        "2016": 1,
+        "2018": 7,
+        "2019": 7,
+        "2020": 4,
+        "2021": 1,
+        "2023": 2,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 33,
+          "Feminino": 1
+        },
+        "raca": {
+          "Não Informada": 28,
+          "Parda": 5,
+          "Branca": 1
+        },
+        "idade_media": 34.61290322580645,
+        "meio_empregado": {
+          "Arma de fogo": 24,
+          "Arma branca": 6,
+          "Outros meios": 4
+        }
+      }
+    },
+    {
+      "name": "Mucambo",
+      "lat": -3.90271,
+      "lon": -40.7452,
+      "crime_rate": 17,
+      "crimes": {
+        "CVLI": 36,
+        "HOMICIDIO DOLOSO": 34,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2010": 1,
+        "2012": 2,
+        "2013": 1,
+        "2014": 1,
+        "2015": 3,
+        "2016": 1,
+        "2017": 6,
+        "2018": 2,
+        "2019": 1,
+        "2020": 2,
+        "2021": 5,
+        "2022": 6,
+        "2023": 3,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 35,
+          "Feminino": 1
+        },
+        "raca": {
+          "Não Informada": 24,
+          "Parda": 11,
+          "Branca": 1
+        },
+        "idade_media": 32.714285714285715,
+        "meio_empregado": {
+          "Arma de fogo": 22,
+          "Arma branca": 11,
+          "Outros meios": 3
+        }
+      }
+    },
+    {
+      "name": "Piquet Carneiro",
+      "lat": -5.80025,
+      "lon": -39.417,
+      "crime_rate": 17,
+      "crimes": {
+        "CVLI": 36,
+        "HOMICIDIO DOLOSO": 35,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2010": 2,
+        "2011": 3,
+        "2012": 4,
+        "2013": 1,
+        "2014": 1,
+        "2015": 3,
+        "2016": 5,
+        "2017": 5,
+        "2018": 2,
+        "2019": 2,
+        "2020": 1,
+        "2022": 1,
+        "2023": 3,
+        "2024": 2
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 33,
+          "Feminino": 3
+        },
+        "raca": {
+          "Não Informada": 33,
+          "Parda": 2,
+          "Branca": 1
+        },
+        "idade_media": 37.303030303030305,
+        "meio_empregado": {
+          "Arma de fogo": 26,
+          "Arma branca": 8,
+          "Outros meios": 2
+        }
+      }
+    },
+    {
+      "name": "Potengi",
+      "lat": -7.09154,
+      "lon": -40.0233,
+      "crime_rate": 16,
+      "crimes": {
+        "CVLI": 33,
+        "HOMICIDIO DOLOSO": 31,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2010": 1,
+        "2011": 3,
+        "2012": 1,
+        "2013": 3,
+        "2014": 2,
+        "2015": 1,
+        "2016": 6,
+        "2017": 4,
+        "2018": 2,
+        "2019": 3,
+        "2021": 3,
+        "2022": 1,
+        "2024": 2
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 33
+        },
+        "raca": {
+          "Não Informada": 23,
+          "Parda": 8,
+          "Preta": 1,
+          "Branca": 1
+        },
+        "idade_media": 38.53125,
+        "meio_empregado": {
+          "Arma de fogo": 21,
+          "Arma branca": 7,
+          "Outros meios": 4,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Barroquinha",
+      "lat": -3.02051,
+      "lon": -41.1358,
+      "crime_rate": 15,
+      "crimes": {
+        "CVLI": 31,
+        "HOMICIDIO DOLOSO": 31
+      },
+      "yearly_data": {
+        "2010": 1,
+        "2011": 1,
+        "2012": 1,
+        "2014": 3,
+        "2015": 1,
+        "2017": 2,
+        "2018": 2,
+        "2019": 2,
+        "2020": 2,
+        "2021": 1,
+        "2022": 3,
+        "2023": 8,
+        "2024": 4
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 26,
+          "Feminino": 5
+        },
+        "raca": {
+          "Parda": 18,
+          "Não Informada": 11,
+          "Branca": 2
+        },
+        "idade_media": 35.733333333333334,
+        "meio_empregado": {
+          "Arma de fogo": 20,
+          "Arma branca": 9,
+          "Outros meios": 2
+        }
+      }
+    },
+    {
+      "name": "Pereiro",
+      "lat": -6.03576,
+      "lon": -38.4624,
+      "crime_rate": 15,
+      "crimes": {
+        "CVLI": 32,
+        "HOMICIDIO DOLOSO": 31,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2011": 1,
+        "2013": 1,
+        "2014": 5,
+        "2015": 1,
+        "2016": 1,
+        "2017": 3,
+        "2019": 1,
+        "2020": 5,
+        "2021": 2,
+        "2022": 1,
+        "2023": 4,
+        "2024": 4
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 31,
+          "Feminino": 1
+        },
+        "raca": {
+          "Não Informada": 16,
+          "Parda": 11,
+          "Branca": 4,
+          "Preta": 1
+        },
+        "idade_media": 36.96551724137931,
+        "meio_empregado": {
+          "Arma de fogo": 24,
+          "Arma branca": 6,
+          "Outros meios": 2
+        }
+      }
+    },
+    {
+      "name": "Uruoca",
+      "lat": -3.30819,
+      "lon": -40.5628,
+      "crime_rate": 15,
+      "crimes": {
+        "CVLI": 32,
+        "HOMICIDIO DOLOSO": 29,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2010": 2,
+        "2011": 2,
+        "2012": 5,
+        "2013": 1,
+        "2014": 2,
+        "2015": 4,
+        "2016": 1,
+        "2017": 2,
+        "2018": 3,
+        "2019": 2,
+        "2020": 1,
+        "2021": 2,
+        "2022": 3,
+        "2023": 1,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 30,
+          "Feminino": 2
+        },
+        "raca": {
+          "Não Informada": 24,
+          "Parda": 8
+        },
+        "idade_media": 38.03225806451613,
+        "meio_empregado": {
+          "Arma de fogo": 17,
+          "Arma branca": 8,
+          "Outros meios": 7
+        }
+      }
+    },
+    {
+      "name": "Croatá",
+      "lat": -4.40481,
+      "lon": -40.9022,
+      "crime_rate": 14,
+      "crimes": {
+        "CVLI": 27,
+        "HOMICIDIO DOLOSO": 26,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2012": 4,
+        "2014": 1,
+        "2015": 2,
+        "2016": 1,
+        "2017": 2,
+        "2018": 1,
+        "2019": 1,
+        "2020": 1,
+        "2021": 6,
+        "2022": 6,
+        "2023": 1,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 23,
+          "Feminino": 4
+        },
+        "raca": {
+          "Não Informada": 18,
+          "Parda": 6,
+          "Branca": 2,
+          "Preta": 1
+        },
+        "idade_media": 39.72,
+        "meio_empregado": {
+          "Arma de fogo": 19,
+          "Outros meios": 6,
+          "Arma branca": 2
+        }
+      }
+    },
+    {
+      "name": "Porteiras",
+      "lat": -7.52265,
+      "lon": -39.114,
+      "crime_rate": 14,
+      "crimes": {
+        "CVLI": 30,
+        "HOMICIDIO DOLOSO": 29,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2010": 3,
+        "2011": 1,
+        "2012": 1,
+        "2013": 2,
+        "2014": 2,
+        "2015": 2,
+        "2016": 2,
+        "2017": 2,
+        "2018": 2,
+        "2019": 5,
+        "2020": 2,
+        "2022": 2,
+        "2023": 1,
+        "2024": 2
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 27,
+          "Feminino": 3
+        },
+        "raca": {
+          "Não Informada": 14,
+          "Parda": 12,
+          "Branca": 4
+        },
+        "idade_media": 37.107142857142854,
+        "meio_empregado": {
+          "Arma de fogo": 19,
+          "Arma branca": 8,
+          "Outros meios": 3
+        }
+      }
+    },
+    {
+      "name": "Ipaporanga",
+      "lat": -4.89764,
+      "lon": -40.7537,
+      "crime_rate": 13,
+      "crimes": {
+        "CVLI": 26,
+        "HOMICIDIO DOLOSO": 24,
+        "FEMINICÍDIO": 1,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2010": 1,
+        "2011": 2,
+        "2012": 1,
+        "2014": 2,
+        "2016": 4,
+        "2017": 1,
+        "2018": 5,
+        "2019": 2,
+        "2022": 3,
+        "2023": 3,
+        "2024": 2
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 19,
+          "Feminino": 7
+        },
+        "raca": {
+          "Não Informada": 21,
+          "Parda": 3,
+          "Branca": 1,
+          "Preta": 1
+        },
+        "idade_media": 36.541666666666664,
+        "meio_empregado": {
+          "Arma de fogo": 16,
+          "Arma branca": 9,
+          "Outros meios": 1
+        }
+      }
+    },
+    {
+      "name": "Deputado Irapuan Pinheiro",
+      "lat": -5.91485,
+      "lon": -39.257,
+      "crime_rate": 12,
+      "crimes": {
+        "CVLI": 25,
+        "HOMICIDIO DOLOSO": 24,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2011": 2,
+        "2015": 6,
+        "2016": 3,
+        "2017": 5,
+        "2019": 2,
+        "2020": 1,
+        "2021": 2,
+        "2022": 1,
+        "2023": 2,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 24,
+          "Feminino": 1
+        },
+        "raca": {
+          "Não Informada": 20,
+          "Branca": 4,
+          "Parda": 1
+        },
+        "idade_media": 45.76,
+        "meio_empregado": {
+          "Arma de fogo": 21,
+          "Arma branca": 3,
+          "Outros meios": 1
+        }
+      }
+    },
+    {
+      "name": "Senador Sá",
+      "lat": -3.35305,
+      "lon": -40.4662,
+      "crime_rate": 12,
+      "crimes": {
+        "CVLI": 25,
+        "HOMICIDIO DOLOSO": 24,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2011": 1,
+        "2012": 1,
+        "2013": 3,
+        "2014": 3,
+        "2015": 1,
+        "2016": 1,
+        "2017": 5,
+        "2018": 1,
+        "2019": 2,
+        "2020": 1,
+        "2021": 1,
+        "2022": 2,
+        "2023": 1,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 22,
+          "Feminino": 3
+        },
+        "raca": {
+          "Não Informada": 22,
+          "Parda": 2,
+          "Branca": 1
+        },
+        "idade_media": 35.04545454545455,
+        "meio_empregado": {
+          "Arma branca": 13,
+          "Arma de fogo": 11,
+          "Outros meios": 1
+        }
+      }
+    },
+    {
+      "name": "Graça",
+      "lat": -4.04422,
+      "lon": -40.749,
+      "crime_rate": 11,
+      "crimes": {
+        "CVLI": 22,
+        "HOMICIDIO DOLOSO": 20,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2011": 1,
+        "2012": 1,
+        "2013": 1,
+        "2014": 2,
+        "2015": 1,
+        "2016": 1,
+        "2018": 1,
+        "2019": 1,
+        "2020": 1,
+        "2021": 2,
+        "2022": 1,
+        "2023": 3,
+        "2024": 6
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 21,
+          "Feminino": 1
+        },
+        "raca": {
+          "Não Informada": 14,
+          "Parda": 7,
+          "Preta": 1
+        },
+        "idade_media": 36.68181818181818,
+        "meio_empregado": {
+          "Arma de fogo": 8,
+          "Outros meios": 7,
+          "Arma branca": 7
+        }
+      }
+    },
+    {
+      "name": "Penaforte",
+      "lat": -7.82163,
+      "lon": -39.0707,
+      "crime_rate": 11,
+      "crimes": {
+        "CVLI": 24,
+        "HOMICIDIO DOLOSO": 23,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2009": 4,
+        "2010": 2,
+        "2013": 2,
+        "2014": 3,
+        "2015": 1,
+        "2016": 1,
+        "2019": 2,
+        "2020": 1,
+        "2021": 2,
+        "2023": 2,
+        "2024": 4
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 22,
+          "Feminino": 2
+        },
+        "raca": {
+          "Não Informada": 17,
+          "Parda": 4,
+          "Branca": 2,
+          "Preta": 1
+        },
+        "idade_media": 35.7,
+        "meio_empregado": {
+          "Arma de fogo": 15,
+          "Arma branca": 6,
+          "Outros meios": 3
+        }
+      }
+    },
+    {
+      "name": "Arneiroz",
+      "lat": -6.3165,
+      "lon": -40.1653,
+      "crime_rate": 10,
+      "crimes": {
+        "CVLI": 21,
+        "HOMICIDIO DOLOSO": 21
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2010": 3,
+        "2013": 1,
+        "2014": 1,
+        "2015": 2,
+        "2016": 2,
+        "2017": 2,
+        "2018": 6,
+        "2019": 1,
+        "2020": 1,
+        "2022": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 19,
+          "Feminino": 2
+        },
+        "raca": {
+          "Não Informada": 15,
+          "Parda": 4,
+          "Branca": 2
+        },
+        "idade_media": 33.55,
+        "meio_empregado": {
+          "Arma branca": 10,
+          "Arma de fogo": 9,
+          "Outros meios": 2
+        }
+      }
+    },
+    {
+      "name": "Itaiçaba",
+      "lat": -4.67146,
+      "lon": -37.833,
+      "crime_rate": 10,
+      "crimes": {
+        "CVLI": 21,
+        "HOMICIDIO DOLOSO": 21
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2010": 1,
+        "2015": 2,
+        "2016": 2,
+        "2018": 1,
+        "2020": 2,
+        "2022": 3,
+        "2023": 3,
+        "2024": 6
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 21
+        },
+        "raca": {
+          "Não Informada": 15,
+          "Parda": 4,
+          "Preta": 1,
+          "Branca": 1
+        },
+        "idade_media": 32.3,
+        "meio_empregado": {
+          "Arma de fogo": 18,
+          "Arma branca": 3
+        }
+      }
+    },
+    {
+      "name": "Abaiara",
+      "lat": -7.34588,
+      "lon": -39.0416,
+      "crime_rate": 9,
+      "crimes": {
+        "CVLI": 20,
+        "HOMICIDIO DOLOSO": 20
+      },
+      "yearly_data": {
+        "2012": 2,
+        "2014": 1,
+        "2015": 3,
+        "2016": 4,
+        "2017": 2,
+        "2018": 1,
+        "2020": 1,
+        "2021": 1,
+        "2022": 2,
+        "2023": 1,
+        "2024": 2
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 19,
+          "Feminino": 1
+        },
+        "raca": {
+          "Não Informada": 12,
+          "Parda": 4,
+          "Branca": 3,
+          "Preta": 1
+        },
+        "idade_media": 34.0,
+        "meio_empregado": {
+          "Arma de fogo": 12,
+          "Arma branca": 6,
+          "Outros meios": 2
+        }
+      }
+    },
+    {
+      "name": "Antonina do Norte",
+      "lat": -6.76919,
+      "lon": -39.987,
+      "crime_rate": 9,
+      "crimes": {
+        "CVLI": 20,
+        "HOMICIDIO DOLOSO": 18,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2010": 3,
+        "2012": 1,
+        "2013": 1,
+        "2014": 1,
+        "2015": 1,
+        "2016": 2,
+        "2018": 1,
+        "2019": 2,
+        "2020": 3,
+        "2024": 4
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 17,
+          "Feminino": 3
+        },
+        "raca": {
+          "Não Informada": 12,
+          "Parda": 6,
+          "Branca": 2
+        },
+        "idade_media": 34.666666666666664,
+        "meio_empregado": {
+          "Arma de fogo": 14,
+          "Arma branca": 5,
+          "Meio não informado": 1
+        }
+      }
+    },
+    {
+      "name": "Ararendá",
+      "lat": -4.74567,
+      "lon": -40.831,
+      "crime_rate": 8,
+      "crimes": {
+        "CVLI": 19,
+        "HOMICIDIO DOLOSO": 19
+      },
+      "yearly_data": {
+        "2011": 3,
+        "2012": 1,
+        "2013": 2,
+        "2015": 2,
+        "2017": 2,
+        "2018": 2,
+        "2020": 1,
+        "2021": 2,
+        "2022": 4
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 16,
+          "Feminino": 3
+        },
+        "raca": {
+          "Não Informada": 18,
+          "Parda": 1
+        },
+        "idade_media": 32.611111111111114,
+        "meio_empregado": {
+          "Arma de fogo": 15,
+          "Arma branca": 3,
+          "Outros meios": 1
+        }
+      }
+    },
+    {
+      "name": "Ipaumirim",
+      "lat": -6.78265,
+      "lon": -38.7179,
+      "crime_rate": 8,
+      "crimes": {
+        "CVLI": 19,
+        "HOMICIDIO DOLOSO": 18,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2009": 3,
+        "2010": 2,
+        "2011": 1,
+        "2012": 1,
+        "2013": 3,
+        "2014": 1,
+        "2015": 1,
+        "2018": 2,
+        "2020": 1,
+        "2021": 2,
+        "2022": 2
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 15,
+          "Feminino": 4
+        },
+        "raca": {
+          "Não Informada": 18,
+          "Parda": 1
+        },
+        "idade_media": 41.6,
+        "meio_empregado": {
+          "Arma de fogo": 10,
+          "Arma branca": 6,
+          "Outros meios": 3
+        }
+      }
+    },
+    {
+      "name": "Ereré",
+      "lat": -6.02751,
+      "lon": -38.3461,
+      "crime_rate": 6,
+      "crimes": {
+        "CVLI": 17,
+        "HOMICIDIO DOLOSO": 16,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2011": 1,
+        "2012": 3,
+        "2013": 1,
+        "2014": 3,
+        "2015": 1,
+        "2018": 1,
+        "2019": 1,
+        "2020": 3,
+        "2021": 2,
+        "2023": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 15,
+          "Feminino": 2
+        },
+        "raca": {
+          "Não Informada": 14,
+          "Parda": 3
+        },
+        "idade_media": 37.13333333333333,
+        "meio_empregado": {
+          "Arma de fogo": 10,
+          "Arma branca": 6,
+          "Outros meios": 1
+        }
+      }
+    },
+    {
+      "name": "Meruoca",
+      "lat": -3.53974,
+      "lon": -40.4531,
+      "crime_rate": 6,
+      "crimes": {
+        "CVLI": 17,
+        "HOMICIDIO DOLOSO": 16,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2009": 4,
+        "2010": 2,
+        "2011": 1,
+        "2013": 1,
+        "2014": 4,
+        "2017": 1,
+        "2020": 1,
+        "2022": 1,
+        "2023": 2
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 15,
+          "Feminino": 2
+        },
+        "raca": {
+          "Não Informada": 14,
+          "Parda": 2,
+          "Branca": 1
+        },
+        "idade_media": 33.07692307692308,
+        "meio_empregado": {
+          "Arma branca": 9,
+          "Arma de fogo": 6,
+          "Outros meios": 2
+        }
+      }
+    },
+    {
+      "name": "Palhano",
+      "lat": -4.73672,
+      "lon": -37.9655,
+      "crime_rate": 6,
+      "crimes": {
+        "CVLI": 17,
+        "HOMICIDIO DOLOSO": 16,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 1
+      },
+      "yearly_data": {
+        "2010": 1,
+        "2013": 1,
+        "2014": 1,
+        "2015": 1,
+        "2017": 2,
+        "2018": 3,
+        "2020": 2,
+        "2021": 1,
+        "2022": 3,
+        "2023": 1,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 15,
+          "Feminino": 2
+        },
+        "raca": {
+          "Não Informada": 16,
+          "Parda": 1
+        },
+        "idade_media": 37.411764705882355,
+        "meio_empregado": {
+          "Arma de fogo": 14,
+          "Outros meios": 3
+        }
+      }
+    },
+    {
+      "name": "Altaneira",
+      "lat": -6.99837,
+      "lon": -39.7356,
+      "crime_rate": 5,
+      "crimes": {
+        "CVLI": 16,
+        "HOMICIDIO DOLOSO": 16
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2010": 2,
+        "2011": 1,
+        "2012": 2,
+        "2013": 1,
+        "2015": 1,
+        "2016": 2,
+        "2019": 1,
+        "2022": 2,
+        "2023": 1,
+        "2024": 2
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 14,
+          "Feminino": 2
+        },
+        "raca": {
+          "Não Informada": 14,
+          "Parda": 1,
+          "Indígena": 1
+        },
+        "idade_media": 26.466666666666665,
+        "meio_empregado": {
+          "Arma de fogo": 12,
+          "Arma branca": 2,
+          "Meio não informado": 1,
+          "Outros meios": 1
+        }
+      }
+    },
+    {
+      "name": "Jati",
+      "lat": -7.6797,
+      "lon": -39.0029,
+      "crime_rate": 5,
+      "crimes": {
+        "CVLI": 16,
+        "HOMICIDIO DOLOSO": 16
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2010": 2,
+        "2011": 2,
+        "2016": 1,
+        "2017": 2,
+        "2019": 1,
+        "2020": 3,
+        "2021": 2,
+        "2022": 1,
+        "2023": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 12,
+          "Feminino": 4
+        },
+        "raca": {
+          "Não Informada": 9,
+          "Parda": 7
+        },
+        "idade_media": 48.92857142857143,
+        "meio_empregado": {
+          "Arma de fogo": 9,
+          "Arma branca": 5,
+          "Outros meios": 2
+        }
+      }
+    },
+    {
+      "name": "Martinópole",
+      "lat": -3.2252,
+      "lon": -40.6896,
+      "crime_rate": 4,
+      "crimes": {
+        "CVLI": 14,
+        "HOMICIDIO DOLOSO": 12,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 2
+      },
+      "yearly_data": {
+        "2009": 1,
+        "2010": 2,
+        "2014": 1,
+        "2016": 1,
+        "2018": 1,
+        "2019": 1,
+        "2020": 1,
+        "2021": 4,
+        "2022": 2
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 13,
+          "Feminino": 1
+        },
+        "raca": {
+          "Não Informada": 11,
+          "Parda": 3
+        },
+        "idade_media": 36.857142857142854,
+        "meio_empregado": {
+          "Arma de fogo": 7,
+          "Arma branca": 4,
+          "Outros meios": 3
+        }
+      }
+    },
+    {
+      "name": "Potiretama",
+      "lat": -5.71287,
+      "lon": -38.1578,
+      "crime_rate": 3,
+      "crimes": {
+        "CVLI": 13,
+        "HOMICIDIO DOLOSO": 13
+      },
+      "yearly_data": {
+        "2011": 1,
+        "2013": 1,
+        "2016": 2,
+        "2017": 1,
+        "2019": 1,
+        "2020": 1,
+        "2022": 3,
+        "2024": 3
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 13
+        },
+        "raca": {
+          "Parda": 6,
+          "Não Informada": 5,
+          "Branca": 2
+        },
+        "idade_media": 36.23076923076923,
+        "meio_empregado": {
+          "Arma de fogo": 10,
+          "Arma branca": 3
+        }
+      }
+    },
+    {
+      "name": "Tarrafas",
+      "lat": -6.67838,
+      "lon": -39.753,
+      "crime_rate": 3,
+      "crimes": {
+        "CVLI": 13,
+        "HOMICIDIO DOLOSO": 13
+      },
+      "yearly_data": {
+        "2012": 1,
+        "2013": 1,
+        "2014": 1,
+        "2016": 2,
+        "2017": 1,
+        "2018": 1,
+        "2019": 2,
+        "2022": 2,
+        "2023": 1,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 11,
+          "Feminino": 2
+        },
+        "raca": {
+          "Não Informada": 11,
+          "Branca": 2
+        },
+        "idade_media": 34.833333333333336,
+        "meio_empregado": {
+          "Arma branca": 6,
+          "Arma de fogo": 4,
+          "Outros meios": 3
+        }
+      }
+    },
+    {
+      "name": "Alcântaras",
+      "lat": -3.58537,
+      "lon": -40.5479,
+      "crime_rate": 2,
+      "crimes": {
+        "CVLI": 11,
+        "HOMICIDIO DOLOSO": 7,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2012": 1,
+        "2014": 1,
+        "2015": 2,
+        "2018": 2,
+        "2020": 1,
+        "2021": 1,
+        "2022": 1,
+        "2023": 2
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 7,
+          "Feminino": 4
+        },
+        "raca": {
+          "Não Informada": 7,
+          "Parda": 4
+        },
+        "idade_media": 35.27272727272727,
+        "meio_empregado": {
+          "Arma branca": 5,
+          "Outros meios": 4,
+          "Arma de fogo": 2
+        }
+      }
+    },
+    {
+      "name": "Moraújo",
+      "lat": -3.46311,
+      "lon": -40.6776,
+      "crime_rate": 2,
+      "crimes": {
+        "CVLI": 11,
+        "HOMICIDIO DOLOSO": 10,
+        "LESAO CORPORAL SEGUIDA DE MORTE": 1
+      },
+      "yearly_data": {
+        "2011": 2,
+        "2014": 3,
+        "2017": 1,
+        "2018": 1,
+        "2020": 2,
+        "2022": 1,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 10,
+          "Feminino": 1
+        },
+        "raca": {
+          "Não Informada": 9,
+          "Parda": 2
+        },
+        "idade_media": 34.18181818181818,
+        "meio_empregado": {
+          "Arma de fogo": 5,
+          "Outros meios": 4,
+          "Arma branca": 2
+        }
+      }
+    },
+    {
+      "name": "Umari",
+      "lat": -6.63893,
+      "lon": -38.7008,
+      "crime_rate": 2,
+      "crimes": {
+        "CVLI": 10,
+        "HOMICIDIO DOLOSO": 10
+      },
+      "yearly_data": {
+        "2011": 2,
+        "2012": 1,
+        "2013": 2,
+        "2014": 1,
+        "2015": 2,
+        "2022": 1,
+        "2023": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 10
+        },
+        "raca": {
+          "Não Informada": 8,
+          "Parda": 2
+        },
+        "idade_media": 29.7,
+        "meio_empregado": {
+          "Arma branca": 4,
+          "Arma de fogo": 4,
+          "Outros meios": 2
+        }
+      }
+    },
+    {
+      "name": "Baixio",
+      "lat": -6.71945,
+      "lon": -38.7134,
+      "crime_rate": 1,
+      "crimes": {
+        "CVLI": 1,
+        "HOMICIDIO DOLOSO": 1
+      },
+      "yearly_data": {
+        "2010": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 1
+        },
+        "raca": {
+          "Não Informada": 1
+        },
+        "idade_media": 41.0,
+        "meio_empregado": {
+          "Outros meios": 1
+        }
+      }
+    },
+    {
+      "name": "Granjeiro",
+      "lat": -6.88134,
+      "lon": -39.2144,
+      "crime_rate": 1,
+      "crimes": {
+        "CVLI": 5,
+        "HOMICIDIO DOLOSO": 5
+      },
+      "yearly_data": {
+        "2010": 1,
+        "2017": 1,
+        "2018": 1,
+        "2019": 1,
+        "2020": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 5
+        },
+        "raca": {
+          "Não Informada": 5
+        },
+        "idade_media": 36.0,
+        "meio_empregado": {
+          "Arma de fogo": 4,
+          "Arma branca": 1
+        }
+      }
+    },
+    {
+      "name": "Pacujá",
+      "lat": -3.98327,
+      "lon": -40.6989,
+      "crime_rate": 1,
+      "crimes": {
+        "CVLI": 6,
+        "HOMICIDIO DOLOSO": 3,
+        "ROUBO SEGUIDO DE MORTE (LATROCINIO)": 2,
+        "FEMINICÍDIO": 1
+      },
+      "yearly_data": {
+        "2010": 1,
+        "2017": 1,
+        "2019": 2,
+        "2021": 1,
+        "2023": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 4,
+          "Feminino": 2
+        },
+        "raca": {
+          "Parda": 3,
+          "Não Informada": 3
+        },
+        "idade_media": 38.666666666666664,
+        "meio_empregado": {
+          "Arma branca": 3,
+          "Arma de fogo": 3
+        }
+      }
+    },
+    {
+      "name": "Pires Ferreira",
+      "lat": -4.23922,
+      "lon": -40.6442,
+      "crime_rate": 1,
+      "crimes": {
+        "CVLI": 9,
+        "HOMICIDIO DOLOSO": 9
+      },
+      "yearly_data": {
+        "2012": 1,
+        "2014": 1,
+        "2016": 1,
+        "2018": 1,
+        "2020": 1,
+        "2021": 2,
+        "2023": 1,
+        "2024": 1
+      },
+      "demographic_data": {
+        "genero": {
+          "Masculino": 8,
+          "Feminino": 1
+        },
+        "raca": {
+          "Não Informada": 7,
+          "Parda": 2
+        },
+        "idade_media": 35.111111111111114,
+        "meio_empregado": {
+          "Arma de fogo": 7,
+          "Arma branca": 1,
+          "Outros meios": 1
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "total_municipalities": 184,
+    "state": "Ceará",
+    "total_cvli": 56318,
+    "years_available": [
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "year_range": "2009-2024",
+    "has_demographic_data": true
+  }
+}

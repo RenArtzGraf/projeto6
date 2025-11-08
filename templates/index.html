@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa de Segurança Pública - Ceará</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="header">
+        <h1>Mapa de Segurança Pública do Ceará</h1>
+        <p class="subtitle">Análise de Indicadores Criminais (2009-2024)</p>
+        
+        <div class="tabs">
+            <button class="tab-button active" data-tab="map">Mapa Interativo</button>
+            <button class="tab-button" data-tab="dashboard">Dashboard de Análises</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <div id="map-tab" class="tab-content active">
+            <div class="sidebar">
+                <div class="search-section">
+                    <h3>Buscar Localização</h3>
+                    <input type="text" id="search-input" placeholder="Digite o nome do município...">
+                    <button id="search-btn">Buscar</button>
+                </div>
+
+                <div class="stats-section">
+                    <h3>Estatísticas Gerais</h3>
+                    <div id="general-stats">
+                        <div class="stat-item">
+                            <span class="stat-label">Municípios:</span>
+                            <span class="stat-value" id="total-municipalities">-</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Taxa Média:</span>
+                            <span class="stat-value" id="avg-crime-rate">-</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Mais Seguro:</span>
+                            <span class="stat-value" id="safest-location">-</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Mais Perigoso:</span>
+                            <span class="stat-value" id="most-dangerous">-</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="legend-section">
+                    <h3>Legenda de Periculosidade</h3>
+                    <div class="legend-item">
+                        <span class="legend-color" style="background-color: #32CD32;"></span>
+                        <span>Muito Baixo (0-9)</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color" style="background-color: #FFD700;"></span>
+                        <span>Baixo (10-19)</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color" style="background-color: #FF8C00;"></span>
+                        <span>Médio (20-39)</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color" style="background-color: #DC143C;"></span>
+                        <span>Alto (40-79)</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color" style="background-color: #8B0000;"></span>
+                        <span>Muito Alto (80+)</span>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <p class="last-update">Última atualização: <span id="last-update">-</span></p>
+                    <p class="data-source">Fonte: <span id="data-source">SSPDS/Supesp - Ceará</span></p>
+                    <button id="refresh-btn" class="refresh-btn">Atualizar Dados</button>
+                </div>
+            </div>
+
+            <div class="main-content">
+                <div id="map"></div>
+                
+                <div id="details-panel" class="details-panel hidden">
+                    <button class="close-btn" id="close-details">&times;</button>
+                    <h2 id="detail-location-name">-</h2>
+                    <div class="detail-stats">
+                        <div class="detail-item">
+                            <span class="detail-label">Nível de Perigo:</span>
+                            <span class="detail-value" id="detail-danger-level">-</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Taxa de Criminalidade:</span>
+                            <span class="detail-value" id="detail-crime-rate">-</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Total de Crimes:</span>
+                            <span class="detail-value" id="detail-total-crimes">-</span>
+                        </div>
+                    </div>
+                    <h3>Tipos de Crimes</h3>
+                    <div id="crime-breakdown"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="dashboard-tab" class="tab-content">
+            <div class="dashboard-container">
+                <h2>Análise Temporal e Comparativa (2009-2024)</h2>
+                
+                <div class="charts-grid">
+                    <div class="chart-container">
+                        <h3>Evolução Temporal de CVLI</h3>
+                        <canvas id="yearly-chart"></canvas>
+                    </div>
+                    
+                    <div class="chart-container">
+                        <h3>Comparação entre Mesorregiões</h3>
+                        <canvas id="mesorregiao-chart"></canvas>
+                    </div>
+                    
+                    <div class="chart-container">
+                        <h3>Breakdown por Tipo de Crime</h3>
+                        <canvas id="crime-type-chart"></canvas>
+                    </div>
+                    
+                    <div class="chart-container">
+                        <h3>Distribuição por Gênero</h3>
+                        <canvas id="gender-chart"></canvas>
+                    </div>
+                    
+                    <div class="chart-container">
+                        <h3>Distribuição por Raça</h3>
+                        <canvas id="race-chart"></canvas>
+                    </div>
+                    
+                    <div class="chart-container">
+                        <h3>Meio Empregado</h3>
+                        <canvas id="weapon-chart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <script src="{{ url_for('static', filename='js/map.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/tabs.js') }}"></script>
+</body>
+</html>
